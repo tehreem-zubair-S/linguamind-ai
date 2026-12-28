@@ -1,7 +1,7 @@
 """
 LinguaMind AI - starter dataset builder.
 
-Creates data/linguamind_dataset.csv with columns:
+Creates data/linguamind_dataset.csv (about 5,250 rows, 40 seed messages per language x intent) with columns:
     text      : the short message
     language  : english | roman_urdu | mixed
     intent    : greeting | question | request | complaint | thanks
@@ -158,6 +158,12 @@ SEEDS = {
     },
 }
 
+from extra_seeds import EXTRA  # noqa: E402  (second batch of hand-written seeds)
+
+for _lang, _intents in EXTRA.items():
+    for _intent, _msgs in _intents.items():
+        SEEDS[_lang][_intent] = SEEDS[_lang][_intent] + [m for m in _msgs if m not in SEEDS[_lang][_intent]]
+
 # Neutral wrappers (they carry no intent information on purpose).
 PREFIX = {
     "english": ["", "", "ok ", "so ", "um ", "well "],
@@ -171,7 +177,25 @@ SUFFIX = {
 }
 PUNCT = ["", "", ".", "!", "?"]  # random on purpose: no label leakage via punctuation
 
-PER_CELL = 70  # target unique rows per (language, intent) cell -> ~1050 rows
+PER_CELL = 350  # target unique rows per (language, intent) cell -> 5,250 rows
+
+
+SPELLING = {  # word -> alternative spellings people really type
+    "please": ["pls", "plz"], "thanks": ["thx", "thnx"], "thank": ["thnk"], "you": ["u"],
+    "mujhe": ["mujhay", "mujhy"], "bohat": ["bohot", "bahut"], "shukriya": ["shukria"],
+    "kya": ["kia"], "nahi": ["nahin", "nhi"], "aap": ["ap"], "hai": ["hy", "he"],
+    "hain": ["hen", "hn"], "kar": ["kr"], "meherbani": ["mehrbani", "meharbani"],
+    "kaise": ["kese", "kaisay"], "yaar": ["yar"], "bhai": ["bhae", "bhay"], "tum": ["tm"],
+    "kab": ["kb"], "mein": ["main", "me"], "kahan": ["kahaan"],
+}
+
+
+def respell(text: str, p: float = 0.30) -> str:
+    out = []
+    for w in text.split():
+        alts = SPELLING.get(w)
+        out.append(random.choice(alts) if alts and random.random() < p else w)
+    return " ".join(out)
 
 
 def elongate(text: str) -> str:
@@ -189,6 +213,7 @@ def elongate(text: str) -> str:
 
 def vary(core: str, lang: str) -> str:
     t = random.choice(PREFIX[lang]) + core + random.choice(SUFFIX[lang])
+    t = respell(t)
     if random.random() < 0.10:
         t = elongate(t)
     t = t + random.choice(PUNCT)

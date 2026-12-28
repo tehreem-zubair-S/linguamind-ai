@@ -8,8 +8,8 @@ Logistic Regression and SVM, served through a web page and a WhatsApp number.
 | File | Purpose |
 |---|---|
 | `LinguaMind_AI_ML_Project.ipynb` | Core ML work: dataset, preprocessing, TF-IDF, 3 classifiers, tuning, evaluation, plots, saves models |
-| `data/linguamind_dataset.csv` | Starter dataset (1,050 rows) |
-| `build_dataset.py` | How the starter dataset was generated (explain this to your professor) |
+| `data/linguamind_dataset.csv` | Starter dataset (5,250 rows from 600 hand-written seed messages) |
+| `build_dataset.py`, `extra_seeds.py` | How the starter dataset was generated (explain this to your professor) |
 | `text_utils.py` | Preprocessing + prediction helpers shared by notebook and app |
 | `app.py` | Flask backend: web page, `/api/predict`, WhatsApp `/webhook` |
 | `test_app.py` | Offline tests (`python test_app.py`) |
