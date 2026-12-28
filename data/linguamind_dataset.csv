@@ -1,0 +1,1051 @@
+text,language,intent,base_id,source
+acha eid muuuubarak dobara,roman_urdu,greeting,roman_urdu_greeting_12,seed_template
+allah aap ko khush rakhe shukriya aaj,roman_urdu,thanks,roman_urdu_thanks_06,seed_template
+achaaaa yeh kitne ka hai.,roman_urdu,question,roman_urdu_question_00,seed_template
+yaar assalam o alaikum,roman_urdu,greeting,roman_urdu_greeting_00,seed_template
+"Hii, nice to meet you?",english,greeting,english_greeting_10,seed_template
+Is ki qeemat kya hai dobara,roman_urdu,question,roman_urdu_question_09,seed_template
+well help me fix this bug btw!,english,request,english_request_08,seed_template
+Aap ka naam kya hai bhai.,roman_urdu,question,roman_urdu_question_01,seed_template
+so when will the results be announced right now!,english,question,english_question_03,seed_template
+Ok good evening bhai jaan abhi?,mixed,greeting,mixed_greeting_07,seed_template
+arey mujhe thora sa waqt dein,roman_urdu,request,roman_urdu_request_02,seed_template
+shukria bhaaaai bhai,roman_urdu,thanks,roman_urdu_thanks_04,seed_template
+oook please update the attendance sheet.,english,request,english_request_11,seed_template
+dekho imtihan kab shuru hoga aaj,roman_urdu,question,roman_urdu_question_02,seed_template
+yaar yeh kaam kaise hoga abhi!,roman_urdu,question,roman_urdu_question_06,seed_template
+shukriya sir thanks for your time today,mixed,thanks,mixed_thanks_13,seed_template
+yeh cheez bilkul bekar nikli.,roman_urdu,complaint,roman_urdu_complaint_11,seed_template
+acha yeh kitne ka hai aaj?,roman_urdu,question,roman_urdu_question_00,seed_template
+btw kindly mujhe location bhej dein tomorrow,mixed,request,mixed_request_06,seed_template
+bohat mehrbani aap ne meri madad ki aaj,roman_urdu,thanks,roman_urdu_thanks_05,seed_template
+ok this app keeps crashing and it is very annoying btw,english,complaint,english_complaint_03,seed_template
+bhai charger de do for a minute bhai!,mixed,request,mixed_request_07,seed_template
+acha thank you baji bohat mehrbani!,mixed,thanks,mixed_thanks_11,seed_template
+Acha whiich bus jati hai university tak tomorrow!,mixed,question,mixed_question_11,seed_template
+dekho bijli subha se gayab hai abhi.,roman_urdu,complaint,roman_urdu_complaint_08,seed_template
+well good night,english,greeting,english_greeting_12,seed_template
+i am grateful for your help tomorrow?,english,thanks,english_thanks_10,seed_template
+do you know the exam date right now,english,question,english_question_10,seed_template
+well thank you so much,english,thanks,english_thanks_00,seed_template
+ok please remind me about the quiz.,english,request,english_request_13,seed_template
+Send me the location please tomorrow!,english,request,english_request_07,seed_template
+Dekho aadab aaaaaj!,roman_urdu,greeting,roman_urdu_greeting_08,seed_template
+arey mujhe thora sa waqt dein bhai,roman_urdu,request,roman_urdu_request_02,seed_template
+Acha kya aap ko pata hai results kab aayenge,mixed,question,mixed_question_09,seed_template
+what is the deadline for submission btw,english,question,english_question_09,seed_template
+hi baji kaisi hain aap tomorrow,mixed,greeting,mixed_greeting_13,seed_template
+Apna number muujhe de dein aaj.,roman_urdu,request,roman_urdu_request_13,seed_template
+"um thanks, that was very helpful tomorrow",english,thanks,english_thanks_06,seed_template
+Ok shukriya for the quick reply bhai?,mixed,thanks,mixed_thanks_02,seed_template
+"thank you, iit works now!",english,thanks,english_thanks_11,seed_template
+acha exam ka schedule kab announce hoga bhai!,mixed,question,mixed_question_04,seed_template
+btw hey dost what's up tomorrow?,mixed,greeting,mixed_greeting_04,seed_template
+arey shukriya aap ka waqt dene ka aaj,roman_urdu,thanks,roman_urdu_thanks_12,seed_template
+dekho aap ka bohat bohat shukriya dobara,roman_urdu,thanks,roman_urdu_thanks_01,seed_template
+when will the results be announced btw?,english,question,english_question_03,seed_template
+ok kindly share the lab manual right now!,english,request,english_request_12,seed_template
+well what is the deadline for submission?,english,question,english_question_09,seed_template
+Ji aap kahan rehte hain dobara,roman_urdu,question,roman_urdu_question_04,seed_template
+so shukriya sir thanks for your time bhai,mixed,thanks,mixed_thanks_13,seed_template
+Btw class cancel kar di bina notice ke!,mixed,complaint,mixed_complaint_06,seed_template
+so thank you bhai jaan aaj!,mixed,thanks,mixed_thanks_05,seed_template
+THANK YOU SO MUCH TODAY!,english,thanks,english_thanks_00,seed_template
+yaar good morning sab ko tomorrow,mixed,greeting,mixed_greeting_02,seed_template
+please mujhe quiz ke baare meiin remind kar dena tomorrow!,mixed,request,mixed_request_09,seed_template
+kaise ho bhai?,roman_urdu,greeting,roman_urdu_greeting_03,seed_template
+ji maine paisay do dafa diye hain bhai,roman_urdu,complaint,roman_urdu_complaint_05,seed_template
+"Ok hello, how is your day going right now?",english,greeting,english_greeting_11,seed_template
+ok please forward the email to the team btw!,english,request,english_request_06,seed_template
+arey koi mere sawal ka jawab nahi deta aaj.,roman_urdu,complaint,roman_urdu_complaint_04,seed_template
+Acha unhone mujhe double charge kar diya refund chahiye tomorrow,mixed,complaint,mixed_complaint_07,seed_template
+acha please email forward kar dein team ko,mixed,request,mixed_request_12,seed_template
+Arey kya tum kal aa rahe ho abhi?,roman_urdu,question,roman_urdu_question_08,seed_template
+Mujhe thora sa waqt dein bhaii.,roman_urdu,request,roman_urdu_request_02,seed_template
+ji class bina bataye cancel kar di gayi,roman_urdu,complaint,roman_urdu_complaint_09,seed_template
+"hi, hope you are doing well again",english,greeting,english_greeting_05,seed_template
+Ok please deadline extend kar dein abhi.,mixed,request,mixed_request_05,seed_template
+bohat shukria jaan abhi.,roman_urdu,thanks,roman_urdu_thanks_10,seed_template
+mera order abhi tak nahi aaya very disappointing,mixed,complaint,mixed_complaint_02,seed_template
+Yaar ek ghanta wait kiya but koi help nahi!,mixed,complaint,mixed_complaint_11,seed_template
+Zara pani dena kaal,roman_urdu,request,roman_urdu_request_05,seed_template
+arey meherbani aap ki dobara.,roman_urdu,thanks,roman_urdu_thanks_02,seed_template
+Acha is class ka timing kya hai tomorrow.,mixed,question,mixed_question_07,seed_template
+salam dost kya hal chal hai bhai,roman_urdu,greeting,roman_urdu_greeting_07,seed_template
+Which bus jati hai university tak tomorrow?,mixed,question,mixed_question_11,seed_template
+yaar kharab raste ne pareshan kar diya hai bhai,roman_urdu,complaint,roman_urdu_complaint_12,seed_template
+um thank you so much!,english,thanks,english_thanks_00,seed_template
+btw yaar internet phir se down hai it is so annoying today!,mixed,complaint,mixed_complaint_01,seed_template
+well the lab computers aaare always broken!,english,complaint,english_complaint_11,seed_template
+acha jazakallah thank you so much abhi,mixed,thanks,mixed_thanks_10,seed_template
+acha aap kahan rehte hain abhi?,roman_urdu,question,roman_urdu_question_04,seed_template
+um how long will the delivery take btw,english,question,english_question_11,seed_template
+yaar please deadline extend kar dein abhi?,mixed,request,mixed_request_05,seed_template
+salam dost kya hal chal hai abhi,roman_urdu,greeting,roman_urdu_greeting_07,seed_template
+Well nobody is replying to my emails.,english,complaint,english_complaint_08,seed_template
+ji salam dost kya hal chal hai,roman_urdu,greeting,roman_urdu_greeting_07,seed_template
+Well this app keeps crashing and it is very annoying today?,english,complaint,english_complaint_03,seed_template
+yaar bhai yeh bohat bura experience tha today!,mixed,complaint,mixed_complaint_13,seed_template
+so class cancel kar di bina notice ke?,mixed,complaint,mixed_complaint_06,seed_template
+so i am very disappointed with the support team again?,english,complaint,english_complaint_04,seed_template
+so how much does this cost again,english,question,english_question_02,seed_template
+um do you know the exam date right now!,english,question,english_question_10,seed_template
+btw hey dost what's up aaj,mixed,greeting,mixed_greeting_04,seed_template
+WELL WHY IS THE SERVER DOWN TOMORROW,english,question,english_question_07,seed_template
+could you lend me your charger.,english,request,english_request_04,seed_template
+meherbani karke mujhe call karna!,roman_urdu,request,roman_urdu_request_01,seed_template
+kya project group mein hai ya individual?,mixed,question,mixed_question_12,seed_template
+hi everyone salam abhi.,mixed,greeting,mixed_greeting_06,seed_template
+dekho mujhe is service se bohat shikayat hai,roman_urdu,complaint,roman_urdu_complaint_10,seed_template
+ok this app keeps crashing and iit is very annoying,english,complaint,english_complaint_03,seed_template
+Paisay kab milenge kal!,roman_urdu,question,roman_urdu_question_13,seed_template
+SO HELLO TODAY!,english,greeting,english_greeting_00,seed_template
+Um greetings,english,greeting,english_greeting_09,seed_template
+Shukriya aap ka waqt dene ka bhai,roman_urdu,thanks,roman_urdu_thanks_12,seed_template
+is ki qeemat kya hai aaj.,roman_urdu,question,roman_urdu_question_09,seed_template
+ook hello everyone!,english,greeting,english_greeting_06,seed_template
+"hey, what's up btw?",english,greeting,english_greeting_08,seed_template
+shukriya for the quick reply!,mixed,thanks,mixed_thanks_02,seed_template
+Can you tell me who the instructor is.,english,question,english_question_04,seed_template
+ok is the library open right now.,english,question,english_question_05,seed_template
+Ji mujhe apne notes bhej do dobara.,roman_urdu,request,roman_urdu_request_00,seed_template
+mera order abhi tak nahi aaya very disappointing today,mixed,complaint,mixed_complaint_02,seed_template
+yaar yeh service bilkul bekar hai i want a refund?,mixed,complaint,mixed_complaint_10,seed_template
+"UM HELLO, HOW IS YOUR DAY GOING TOMORROW?",english,greeting,english_greeting_11,seed_template
+ok you charged me twice for the same item right now,english,complaint,english_complaint_06,seed_template
+dekho mehrbani aap ka tawun aaj?,roman_urdu,thanks,roman_urdu_thanks_13,seed_template
+how much time lagega delivery mein bhai?,mixed,question,mixed_question_08,seed_template
+yaar bhai mujhe riide de do campus tak today,mixed,request,mixed_request_11,seed_template
+Hi subha bakhair have a great day tomorrow,mixed,greeting,mixed_greeting_10,seed_template
+meeting kab start hogi sir aaj?,mixed,question,mixed_question_00,seed_template
+Ok aap ka bohat thanks for sharing notes aaj?,mixed,thanks,mixed_thanks_07,seed_template
+DEKHO AAP KAISE HAIN ABHI,roman_urdu,greeting,roman_urdu_greeting_06,seed_template
+dekho yeh kaam kaise hoga dobara?,roman_urdu,question,roman_urdu_question_06,seed_template
+mera saman abhi tak nahi pohancha abhi!,roman_urdu,complaint,roman_urdu_complaint_01,seed_template
+sir please lab manual share kar dein bhai?,mixed,request,mixed_request_13,seed_template
+send me the location please,english,request,english_request_07,seed_template
+Acha class cancel kar di bina notice ke aaj,mixed,complaint,mixed_complaint_06,seed_template
+GOOD NIGHT TOMOOORROW,english,greeting,english_greeting_12,seed_template
+Ok the food waaaas cold and the service was terrible btw.,english,complaint,english_complaint_00,seed_template
+"so hi, hope you are doing well right now",english,greeting,english_greeting_05,seed_template
+which bus jati hai university tak!,mixed,question,mixed_question_11,seed_template
+UM THE DELIVERY WAS LATE AND THE PACKAGE WAAAAS DAMAGED RIGHT NOW,english,complaint,english_complaint_07,seed_template
+do you know the exam date.,english,question,english_question_10,seed_template
+thanks bhai bohat shukriya tomorrow,mixed,thanks,mixed_thanks_00,seed_template
+um thanks for the quick reply tomorrow,english,thanks,english_thanks_03,seed_template
+aap ne mujhe bohat intezar karwaya.,roman_urdu,complaint,roman_urdu_complaint_06,seed_template
+ok help me fix this bug right now,english,request,english_request_08,seed_template
+btw ek ghanta wait kiya but koi help nahi abhi,mixed,complaint,mixed_complaint_11,seed_template
+So meeting kab start hogi sir bhai.,mixed,question,mixed_question_00,seed_template
+um whaat time does the meeting start tomorrow,english,question,english_question_00,seed_template
+yaar bhai password reset kaise karte hain aaj!,mixed,question,mixed_question_10,seed_template
+could you lend me your charger right now,english,request,english_request_04,seed_template
+"ok hi, nice to meet you right now",english,greeting,english_greeting_10,seed_template
+ok the food was cold and the service was terrible.,english,complaint,english_complaint_00,seed_template
+um hey how are you today.,english,greeting,english_greeting_04,seed_template
+btw thank you baaji bohat mehrbani today,mixed,thanks,mixed_thanks_11,seed_template
+"well hi, nice to meet you right now.",english,greeting,english_greeting_10,seed_template
+yaar zara paaani dena?,roman_urdu,request,roman_urdu_request_05,seed_template
+"thank you, it works now right now?",english,thanks,english_thanks_11,seed_template
+thanks yaar you saved me tomorrow.,mixed,thanks,mixed_thanks_06,seed_template
+so mujhe report review karwana hai please check kar do today!,mixed,request,mixed_request_08,seed_template
+Yaar internet phir se band ho gaya hai abhi!,roman_urdu,complaint,roman_urdu_complaint_02,seed_template
+ok thanks for the quick reply today,english,thanks,english_thanks_03,seed_template
+thanks for the quick reply,english,thanks,english_thanks_03,seed_template
+so mera order abhi tak nahi aaya very disappointing!,mixed,complaint,mixed_complaint_02,seed_template
+well much appreciated tomorrow.,english,thanks,english_thanks_05,seed_template
+sir please lab manual share kar dein,mixed,request,mixed_request_13,seed_template
+dekho muujhe thora sa waqt dein?,roman_urdu,request,roman_urdu_request_02,seed_template
+dekho bohat mehrbani aap ne meri madad ki?,roman_urdu,thanks,roman_urdu_thanks_05,seed_template
+ji bohat achi baat shukriya kal,roman_urdu,thanks,roman_urdu_thanks_07,seed_template
+yaar mujhe wahan tak chor do?,roman_urdu,request,roman_urdu_request_12,seed_template
+meri madad karo!,roman_urdu,request,roman_urdu_request_09,seed_template
+acha khana bohat thanda tha aur service bohat kharab thi dobara.,roman_urdu,complaint,roman_urdu_complaint_00,seed_template
+heeeello everyone,english,greeting,english_greeting_06,seed_template
+acha ghar kab pohanchoge!,roman_urdu,question,roman_urdu_question_07,seed_template
+um the delivery was late and the package was damaged right now.,english,complaint,english_complaint_07,seed_template
+Arey mujhe paisay udhaar chahiye?,roman_urdu,request,roman_urdu_request_10,seed_template
+So which bus jati hai university tak,mixed,question,mixed_question_11,seed_template
+Um much appreciated btw.,english,thanks,english_thanks_05,seed_template
+ji meherbani karke mujhe call karna dobara.,roman_urdu,request,roman_urdu_request_01,seed_template
+yaar yaar please meri help karo assignment mein,mixed,request,mixed_request_03,seed_template
+ji mujhe location bhej do dobara?,roman_urdu,request,roman_urdu_request_06,seed_template
+so much appreciated again!,english,thanks,english_thanks_05,seed_template
+SO THANKS DOST AB KAAM HO GAYA TODAY.,mixed,thanks,mixed_thanks_09,seed_template
+Internet phir se band ho gaya hai aaj!,roman_urdu,complaint,roman_urdu_complaint_02,seed_template
+acha kharab raste ne pareshan kar diya hai dobara.,roman_urdu,complaint,roman_urdu_complaint_12,seed_template
+yaar dukandaar ne mujhe ghalat cheez de di kal!,roman_urdu,complaint,roman_urdu_complaint_07,seed_template
+So many thanks for the support tomorrow!,english,thanks,english_thanks_08,seed_template
+THANKS FOR THE HELP AAP KA SHUKRIYA.,mixed,thanks,mixed_thanks_12,seed_template
+Yaar thank you yaar aap ne meri bohat help ki abhi?,mixed,thanks,mixed_thanks_01,seed_template
+so my order has not arrived yet tomorrow.,english,complaint,english_complaint_01,seed_template
+Bijli subha se gayab hai aaj.,roman_urdu,complaint,roman_urdu_complaint_08,seed_template
+AREY INTERNET PHIR SE BAND HO GAYA HAI.,roman_urdu,complaint,roman_urdu_complaint_02,seed_template
+Dekho bohat achi baat shukriya dobara?,roman_urdu,thanks,roman_urdu_thanks_07,seed_template
+acha much appreciated bhai shukriya abhi!,mixed,thanks,mixed_thanks_08,seed_template
+Ok delivery bohat late hui and package damaged tha!,mixed,complaint,mixed_complaint_00,seed_template
+soooo many thanks for the support right now.,english,thanks,english_thanks_08,seed_template
+where can i find the lecture slides btw.,english,question,english_question_13,seed_template
+btw kya aap ko pata hai results kab aayenge tomorrow.,mixed,question,mixed_question_09,seed_template
+ok hey how are you btw,english,greeting,english_greeting_04,seed_template
+um how do i reset my password right now,english,question,english_question_06,seed_template
+dekho aap kaise hain,roman_urdu,greeting,roman_urdu_greeting_06,seed_template
+Ok greeetings tomorrow,english,greeting,english_greeting_09,seed_template
+Is this assignment individual or group again,english,question,english_question_12,seed_template
+btw bohat shukria sir really appreciate it tomorrow.,mixed,thanks,mixed_thanks_04,seed_template
+So good evening?,english,greeting,english_greeting_03,seed_template
+um thanks buddy you saved me?,english,thanks,english_thanks_09,seed_template
+um i am grateful for your help tomorrow!,english,thanks,english_thanks_10,seed_template
+the internet is not working again btw?,english,complaint,english_complaint_02,seed_template
+"thanks, that was very helpful!",english,thanks,english_thanks_06,seed_template
+dekho aadab kal?,roman_urdu,greeting,roman_urdu_greeting_08,seed_template
+arey kaise ho bhai!,roman_urdu,greeting,roman_urdu_greeting_03,seed_template
+Much appreciated bhai shukriya.,mixed,thanks,mixed_thanks_08,seed_template
+btw delivery bohat late hui and package damaged tha abhi.,mixed,complaint,mixed_complaint_00,seed_template
+ji aap ka naam kya hai bhai!,roman_urdu,question,roman_urdu_question_01,seed_template
+yaar subha bakhair kal!,roman_urdu,greeting,roman_urdu_greeting_05,seed_template
+acha allah aap ko khush rakhe shukriya abhi,roman_urdu,thanks,roman_urdu_thanks_06,seed_template
+mujhe ek cup chai bana do bhai?,roman_urdu,request,roman_urdu_request_11,seed_template
+tumhari tabiyaaat ab kaisi hai aaj,roman_urdu,question,roman_urdu_question_12,seed_template
+internet phir seee band ho gaya hai dobara,roman_urdu,complaint,roman_urdu_complaint_02,seed_template
+Please send me the notes btw!,english,request,english_request_00,seed_template
+mujhe apne notes bhej do aaj,roman_urdu,request,roman_urdu_request_00,seed_template
+so aap ka bohat thanks for sharing notes?,mixed,thanks,mixed_thanks_07,seed_template
+kya tum kal aa rahe ho dobara,roman_urdu,question,roman_urdu_question_08,seed_template
+Dekho aap ka naam kya hai dobara.,roman_urdu,question,roman_urdu_question_01,seed_template
+arey mera saman abhi tak nahi pohancha abhi?,roman_urdu,complaint,roman_urdu_complaint_01,seed_template
+good evening btw.,english,greeting,english_greeting_03,seed_template
+Yeh bohat bura tareeqa hai bhai,roman_urdu,complaint,roman_urdu_complaint_03,seed_template
+acha hello sir aap kaise hain today!,mixed,greeting,mixed_greeting_05,seed_template
+ok is the library open btw.,english,question,english_question_05,seed_template
+Ok mujhe report review karwana hai please check kar do today,mixed,request,mixed_request_08,seed_template
+achaaaa ghar kab pohanchoge abhi.,roman_urdu,question,roman_urdu_question_07,seed_template
+yaar allah aap ko khush rakhe shukriya dobara.,roman_urdu,thanks,roman_urdu_thanks_06,seed_template
+App bar bar crash ho rahi hai tomorrow?,mixed,complaint,mixed_complaint_04,seed_template
+ji imtihan kab shuru hoga!,roman_urdu,question,roman_urdu_question_02,seed_template
+"Um thank you, it works now?",english,thanks,english_thanks_11,seed_template
+app bar bar crash ho rahi hai aaj!,mixed,complaint,mixed_complaint_04,seed_template
+Aaaacha hi everyone salam today?,mixed,greeting,mixed_greeting_06,seed_template
+acha ghar kab pohanchoge aaj.,roman_urdu,question,roman_urdu_question_07,seed_template
+arey eid mubarak dobara!,roman_urdu,greeting,roman_urdu_greeting_12,seed_template
+assalam o aaalaikum?,roman_urdu,greeting,roman_urdu_greeting_00,seed_template
+well thanks buddy you saved me right now,english,thanks,english_thanks_09,seed_template
+well thank you for sharing the notes btw,english,thanks,english_thanks_04,seed_template
+btw thanks for the help aap ka shukriya today,mixed,thanks,mixed_thanks_12,seed_template
+acha eid mubarak kal.,roman_urdu,greeting,roman_urdu_greeting_12,seed_template
+well please update the attendance sheet,english,request,english_request_11,seed_template
+HELLO SIR AAP KAISE HAIN BHAI!,mixed,greeting,mixed_greeting_05,seed_template
+what time does the meeting start today,english,question,english_question_00,seed_template
+Yaar zara pani dena abhi.,roman_urdu,request,roman_urdu_request_05,seed_template
+Acha sab theek thaak aaj,roman_urdu,greeting,roman_urdu_greeting_13,seed_template
+assalam o alaikum how are you today,mixed,greeting,mixed_greeting_03,seed_template
+yaar please meri help karo assignment mein today,mixed,request,mixed_request_03,seed_template
+yaar delivery bohat late hui and package damaged tha aaj?,mixed,complaint,mixed_complaint_00,seed_template
+so hi everyone salam aaj,mixed,greeting,mixed_greeting_06,seed_template
+cheers for the help btw,english,thanks,english_thanks_13,seed_template
+arey yeh kaam kaise hoga!,roman_urdu,question,roman_urdu_question_06,seed_template
+Where is the library yaar mujhe nahi pata bhai,mixed,question,mixed_question_05,seed_template
+well thanks buddy you saved me today,english,thanks,english_thanks_09,seed_template
+so thanks for letting me know btw,english,thanks,english_thanks_12,seed_template
+btw lab ke computers hamesha kharab rehte hain?,mixed,complaint,mixed_complaint_12,seed_template
+well i am very disappointed with the support team again?,english,complaint,english_complaint_04,seed_template
+dekho aap ka ehsan hai!,roman_urdu,thanks,roman_urdu_thanks_08,seed_template
+Ok thanks a lot for your help btw!,english,thanks,english_thanks_01,seed_template
+Deeekho mehrbani aap ka tawun bhai,roman_urdu,thanks,roman_urdu_thanks_13,seed_template
+arey is ki qeemat kya hai bhai?,roman_urdu,question,roman_urdu_question_09,seed_template
+THANK YOU SO MUCH?,english,thanks,english_thanks_00,seed_template
+BTW KYA AAP KO PATA HAI RESULTS KAB AAYENGE TODAY?,mixed,question,mixed_question_09,seed_template
+Ok how much does this cost tomorrow!,english,question,english_question_02,seed_template
+Ok thanks a lot for your help tomorrow,english,thanks,english_thanks_01,seed_template
+OK BHAI PASSWORD RESET KAISE KARTE HAIN TOMORROW!,mixed,question,mixed_question_10,seed_template
+CHEERS FOR THE HELP TODAY?,english,thanks,english_thanks_13,seed_template
+koi mere sawal ka jawab nahi deta,roman_urdu,complaint,roman_urdu_complaint_04,seed_template
+mera saman abhi tak nahi pohancha kal!,roman_urdu,complaint,roman_urdu_complaint_01,seed_template
+"so hey, what's up",english,greeting,english_greeting_08,seed_template
+so please forward the email to the team?,english,request,english_request_06,seed_template
+WELL THE INTERNET IS NOT WOOORKING AGAIN TOMORROW?,english,complaint,english_complaint_02,seed_template
+thank you so much tomorrow.,english,thanks,english_thanks_00,seed_template
+Meherbani aap ki?,roman_urdu,thanks,roman_urdu_thanks_02,seed_template
+acha please mujhe notes send kar do tomorrow.,mixed,request,mixed_request_00,seed_template
+Thanks a lot for your help,english,thanks,english_thanks_01,seed_template
+bijli subhaaaa se gayab hai aaj?,roman_urdu,complaint,roman_urdu_complaint_08,seed_template
+yaar meri madad karo!,roman_urdu,request,roman_urdu_request_09,seed_template
+"Well hello, how is your day going again!",english,greeting,english_greeting_11,seed_template
+bohaat shukriya dobara,roman_urdu,thanks,roman_urdu_thanks_00,seed_template
+btw can you mujhe call back karna bhai,mixed,request,mixed_request_02,seed_template
+so i have been waiting for an hour and no one helped,english,complaint,english_complaint_13,seed_template
+Btw hello sir aap kaise hain today,mixed,greeting,mixed_greeting_05,seed_template
+ok yeh server down kyun hai,mixed,question,mixed_question_13,seed_template
+Ok you charged me twice for the same item.,english,complaint,english_complaint_06,seed_template
+um the product quality is very poor again?,english,complaint,english_complaint_12,seed_template
+dekho kya aaj dukaan khuli hai kal?,roman_urdu,question,roman_urdu_question_05,seed_template
+Apna number mujhe de dein kal.,roman_urdu,request,roman_urdu_request_13,seed_template
+acha aap ka naam kya hai dobara?,roman_urdu,question,roman_urdu_question_01,seed_template
+acha maine paisay do dafa diye hain.,roman_urdu,complaint,roman_urdu_complaint_05,seed_template
+Ok lab ke computers hamesha kharab rehte hain tomorrow.,mixed,complaint,mixed_complaint_12,seed_template
+so the lab computers are always broken.,english,complaint,english_complaint_11,seed_template
+acha kharab raste ne pareshan kar diya hai aaj!,roman_urdu,complaint,roman_urdu_complaint_12,seed_template
+kya haaaaal hai?,roman_urdu,greeting,roman_urdu_greeting_04,seed_template
+Um can you tell me who the instructor is again.,english,question,english_question_04,seed_template
+which bus goes to the university today,english,question,english_question_08,seed_template
+So good evening btw,english,greeting,english_greeting_03,seed_template
+bohat mehrbani aap ne meri madad ki dobara?,roman_urdu,thanks,roman_urdu_thanks_05,seed_template
+well nobody is replying to my emails right now,english,complaint,english_complaint_08,seed_template
+Um can you share the project file right now!,english,request,english_request_01,seed_template
+Acha meeting kab start hogi sir,mixed,question,mixed_question_00,seed_template
+dekho maine paisay do dafa diye hain dobara.,roman_urdu,complaint,roman_urdu_complaint_05,seed_template
+kya haal hai bhai?,roman_urdu,greeting,roman_urdu_greeting_04,seed_template
+which bus goes to the university btw,english,question,english_question_08,seed_template
+how long will the delivery take.,english,question,english_question_11,seed_template
+aap ka bohat thanks for sharing notes today,mixed,thanks,mixed_thanks_07,seed_template
+ok when will the reeesults be announced tomorrow.,english,question,english_question_03,seed_template
+Baraye meherbani darwaza band kar dein aaj,roman_urdu,request,roman_urdu_request_03,seed_template
+Ji tumhari tabiyat ab kaisi hai abhi.,roman_urdu,question,roman_urdu_question_12,seed_template
+internet phir se band ho gaya hai bhai,roman_urdu,complaint,roman_urdu_complaint_02,seed_template
+DEKHO MAINE PAISAY DO DAFA DIYE HAIN AAJ,roman_urdu,complaint,roman_urdu_complaint_05,seed_template
+arey meherbani karke jaldi aa jao abhi,roman_urdu,request,roman_urdu_request_08,seed_template
+so please deadline extend kar deiiin abhi.,mixed,request,mixed_request_05,seed_template
+Ok many thanks for the support right now,english,thanks,english_thanks_08,seed_template
+good morning btw,english,greeting,english_greeting_02,seed_template
+YAAR BUS KAHAN SE MILEGI ABHI?,roman_urdu,question,roman_urdu_question_03,seed_template
+how do i reset my password again.,english,question,english_question_06,seed_template
+ok can you tell me who the instructor is,english,question,english_question_04,seed_template
+So kya project group mein hai ya individual!,mixed,question,mixed_question_12,seed_template
+yaar is class ka timing kya hai!,mixed,question,mixed_question_07,seed_template
+acha tumhari tabiyat ab kaisi hai dobara?,roman_urdu,question,roman_urdu_question_12,seed_template
+class cancel kar di bina notice ke bhai.,mixed,complaint,mixed_complaint_06,seed_template
+Ok thanks buddy you saved me again!,english,thanks,english_thanks_09,seed_template
+um the class was cancelled without any notice today,english,complaint,english_complaint_05,seed_template
+arey mujhe apne notes bhej do dobara?,roman_urdu,request,roman_urdu_request_00,seed_template
+YEH KAAM KAISE HOGA DOBARA,roman_urdu,question,roman_urdu_question_06,seed_template
+eid mubarak aaj?,roman_urdu,greeting,roman_urdu_greeting_12,seed_template
+Dekho mujhe thora sa waqt dein aaj.,roman_urdu,request,roman_urdu_request_02,seed_template
+Yaar thanks yaar you saved me bhai,mixed,thanks,mixed_thanks_06,seed_template
+acha kya aap ko pata hai results kab aayenge tomorrow?,mixed,question,mixed_question_09,seed_template
+Um where is the nearest bank again,english,question,english_question_01,seed_template
+mehrbani aap ka tawun bhai.,roman_urdu,thanks,roman_urdu_thanks_13,seed_template
+so the product quality is very poor btw?,english,complaint,english_complaint_12,seed_template
+ji kya haal hai kal.,roman_urdu,greeting,roman_urdu_greeting_04,seed_template
+hello sir aap kaise hain tomorrow!,mixed,greeting,mixed_greeting_05,seed_template
+HELLO AAP SAB KO EID MUBARAK?,mixed,greeting,mixed_greeting_08,seed_template
+Hey buddy tomorrow.,english,greeting,english_greeting_13,seed_template
+yaar please meri help karo assignment mein abhi?,mixed,request,mixed_request_03,seed_template
+um i neeeed you to review my report?,english,request,english_request_05,seed_template
+ji bohat achi baat shukriya abhi!,roman_urdu,thanks,roman_urdu_thanks_07,seed_template
+well where can i find the lecture slides today?,english,question,english_question_13,seed_template
+yaar kya tum kal aa rahe ho dobara!,roman_urdu,question,roman_urdu_question_08,seed_template
+acha meri madad karo bhai.,roman_urdu,request,roman_urdu_request_09,seed_template
+arey tahe dil se shukriya abhi?,roman_urdu,thanks,roman_urdu_thanks_11,seed_template
+well thiiis is unacceptable i want a refund today.,english,complaint,english_complaint_10,seed_template
+Yaar kaise ho abhi!,roman_urdu,greeting,roman_urdu_greeting_03,seed_template
+ok the internet is not working again today?,english,complaint,english_complaint_02,seed_template
+yaar exam ka schedule kab announce hoga bhai.,mixed,question,mixed_question_04,seed_template
+Meri madad karo dobara!,roman_urdu,request,roman_urdu_request_09,seed_template
+Dekho apna number mujhe de dein abhi,roman_urdu,request,roman_urdu_request_13,seed_template
+ok the internet is not working again,english,complaint,english_complaint_02,seed_template
+so class cancel kar di bina notice ke today?,mixed,complaint,mixed_complaint_06,seed_template
+Yaar eid mubarak abhi.,roman_urdu,greeting,roman_urdu_greeting_12,seed_template
+yaar please deadline extend kar dein bhai!,mixed,request,mixed_request_05,seed_template
+i need you to review my report again,english,request,english_request_05,seed_template
+so thank you yaar aap ne meri bohat help ki!,mixed,thanks,mixed_thanks_01,seed_template
+yaar imtihan kab shuru hoga bhai.,roman_urdu,question,roman_urdu_question_02,seed_template
+acha imtihan kab shuru hoga.,roman_urdu,question,roman_urdu_question_02,seed_template
+Ji apnaaa number mujhe de dein dobara,roman_urdu,request,roman_urdu_request_13,seed_template
+arey shukria bhai,roman_urdu,thanks,roman_urdu_thanks_04,seed_template
+acha yeh kaam kaise hoga bhai.,roman_urdu,question,roman_urdu_question_06,seed_template
+aap ka ehsan hai bhai!,roman_urdu,thanks,roman_urdu_thanks_08,seed_template
+"hey, what's uuuup tomorrow",english,greeting,english_greeting_08,seed_template
+well i need you to review my report again!,english,request,english_request_05,seed_template
+Arey shab bakhair bhai.,roman_urdu,greeting,roman_urdu_greeting_10,seed_template
+Yaar kisi ne meeri baat nahi suni abhi,roman_urdu,complaint,roman_urdu_complaint_13,seed_template
+i have been waiting for an hour and no one helped!,english,complaint,english_complaint_13,seed_template
+ok i really appreciate it,english,thanks,english_thanks_02,seed_template
+acha bohat achi baat shukriya aaj,roman_urdu,thanks,roman_urdu_thanks_07,seed_template
+acha how much time lagega delivery mein aaj!,mixed,question,mixed_question_08,seed_template
+mujhe project ka link send karo please today,mixed,request,mixed_request_04,seed_template
+Dekho maine paisay do dafa diye hain abhi!,roman_urdu,complaint,roman_urdu_complaint_05,seed_template
+ok thank you yaar aap ne merii bohat help ki bhai.,mixed,thanks,mixed_thanks_01,seed_template
+hi baji kaisi haaaain aap abhi?,mixed,greeting,mixed_greeting_13,seed_template
+Btw thank you bhai jaan aaj,mixed,thanks,mixed_thanks_05,seed_template
+So bhai yeh product kitne ka hai today,mixed,question,mixed_question_03,seed_template
+meri madad karo aaj,roman_urdu,request,roman_urdu_request_09,seed_template
+aap ne mujhe bohat intezar karwaya kal?,roman_urdu,complaint,roman_urdu_complaint_06,seed_template
+Ji mera saman abhi tak nahi pohancha?,roman_urdu,complaint,roman_urdu_complaint_01,seed_template
+ok assalam o alaikum how are you!,mixed,greeting,mixed_greeting_03,seed_template
+lab ke computers hamesha kharab rehte hain tomorrow,mixed,complaint,mixed_complaint_12,seed_template
+KINDLY HELP ME WITH THIS ASSIGNMENT TOMORROW?,english,request,english_request_02,seed_template
+this is unacceptable i want a refund!,english,complaint,english_complaint_10,seed_template
+kal subha mujhe jaga dena!,roman_urdu,request,roman_urdu_request_07,seed_template
+btw bhai yeh product kitne ka hai abhi?,mixed,question,mixed_question_03,seed_template
+the food was cold and the service was terrible,english,complaint,english_complaint_00,seed_template
+EXAM KA SCHEDULE KAB ANNOUNCE HOGA TOMORROW!,mixed,question,mixed_question_04,seed_template
+um how long will the delivery take tomorrow?,english,question,english_question_11,seed_template
+so kindly share the lab manual!,english,request,english_request_12,seed_template
+so i really appreciate it tomorrow,english,thanks,english_thanks_02,seed_template
+Dekho paisay kab milenge kal?,roman_urdu,question,roman_urdu_question_13,seed_template
+dekho meherbani karke jaldi aa jao.,roman_urdu,request,roman_urdu_request_08,seed_template
+arey meherbani karke mujhee call karna!,roman_urdu,request,roman_urdu_request_01,seed_template
+ok yaar please meri help karo assignment mein abhi.,mixed,request,mixed_request_03,seed_template
+good moooorning right now,english,greeting,english_greeting_02,seed_template
+yaar mujhe ek cup chai bana do dobaraaa,roman_urdu,request,roman_urdu_request_11,seed_template
+so is the library open again!,english,question,english_question_05,seed_template
+ji aap ne mujhe bohat intezar karwaya aaj,roman_urdu,complaint,roman_urdu_complaint_06,seed_template
+SOOO THANKS FOR LETTING ME KNOW TODAY?,english,thanks,english_thanks_12,seed_template
+meherbani karke jaldi aa jao kal,roman_urdu,request,roman_urdu_request_08,seed_template
+dekho bohat shukria jaan aaj,roman_urdu,thanks,roman_urdu_thanks_10,seed_template
+Ji mujhe apni kitab de do dobara,roman_urdu,request,roman_urdu_request_04,seed_template
+Bhai mujhe ride de do campus tak tomorrow!,mixed,request,mixed_request_11,seed_template
+yaar yeh assignment ki deadline kya hai today,mixed,question,mixed_question_01,seed_template
+"Hi, nice to meet you",english,greeting,english_greeting_10,seed_template
+Yaar yeh server down kyun hai today,mixed,question,mixed_question_13,seed_template
+subha bakhair aaj,roman_urdu,greeting,roman_urdu_greeting_05,seed_template
+much appreciated tomorrow.,english,thanks,english_thanks_05,seed_template
+Hi baji kaisi hain aap aaj!,mixed,greeting,mixed_greeting_13,seed_template
+ji kisi ne meri baat nahi suni bhai!,roman_urdu,complaint,roman_urdu_complaint_13,seed_template
+salam!,roman_urdu,greeting,roman_urdu_greeting_01,seed_template
+Yaar yeh service bilkul bekar hai i want a refund bhai,mixed,complaint,mixed_complaint_10,seed_template
+jazakallah thank you so much aaj?,mixed,thanks,mixed_thanks_10,seed_template
+btw good evening bhai jaan bhai?,mixed,greeting,mixed_greeting_07,seed_template
+um kindly help me with this assignment today.,english,request,english_request_02,seed_template
+ok how long will the delivery take again,english,question,english_question_11,seed_template
+Ji meherbani aap ki abhi,roman_urdu,thanks,roman_urdu_thanks_02,seed_template
+arey meherbani karke jaldi aa jao?,roman_urdu,request,roman_urdu_request_08,seed_template
+arey bijli subha se gayab hai bhai?,roman_urdu,complaint,roman_urdu_complaint_08,seed_template
+Yaar yaar internet phir se down hai it is so annoying bhai.,mixed,complaint,mixed_complaint_01,seed_template
+Um how much does this cost riight now!,english,question,english_question_02,seed_template
+ACHA SHUKRIYA FOR THEEEE QUICK REPLY ABHI?,mixed,thanks,mixed_thanks_02,seed_template
+so kindly help me with this assignment tomorrow?,english,request,english_request_02,seed_template
+sab theek thaak!,roman_urdu,greeting,roman_urdu_greeting_13,seed_template
+so the class was cancelled without any notice.,english,complaint,english_complaint_05,seed_template
+BTW GOOD EVENING BHAI JAAN,mixed,greeting,mixed_greeting_07,seed_template
+ok mera order abhi tak nahi aayaaaa very disappointing bhai,mixed,complaint,mixed_complaint_02,seed_template
+um hello everyone right now!,english,greeting,english_greeting_06,seed_template
+um cheers for the help again,english,thanks,english_thanks_13,seed_template
+um how much does this cost tomorrow!,english,question,english_question_02,seed_template
+um i am grateful for your help today.,english,thanks,english_thanks_10,seed_template
+hi subha bakhair have a great day todaaay,mixed,greeting,mixed_greeting_10,seed_template
+ok thank you for sharing the notes again!,english,thanks,english_thanks_04,seed_template
+ok please send me the notes again?,english,request,english_request_00,seed_template
+Acha much appreciated bhai shukriya bhai.,mixed,thanks,mixed_thanks_08,seed_template
+yaar mera order abhi tak nahi aaya very disappointing.,mixed,complaint,mixed_complaint_02,seed_template
+yaar bhai mujhe ride de do campus tak.,mixed,request,mixed_request_11,seed_template
+so is this assignment individual or group btw,english,question,english_question_12,seed_template
+so jaazakallah thank you so much,mixed,thanks,mixed_thanks_10,seed_template
+YAAR SALAM HOPE YOU ARE DOING WELL?,mixed,greeting,mixed_greeting_12,seed_template
+Well please forward the email to the team today.,english,request,english_request_06,seed_template
+"um hey, what's up tomorrow?",english,greeting,english_greeting_08,seed_template
+bohat shukriya dobara?,roman_urdu,thanks,roman_urdu_thanks_00,seed_template
+please extend the deadline again?,english,request,english_request_09,seed_template
+ok yeh work complete kar dena please today,mixed,request,mixed_request_10,seed_template
+yaar kya aap mujhe bata sakte ho what is the fee bhai,mixed,question,mixed_question_02,seed_template
+ji yeh kitne ka hai dobara.,roman_urdu,question,roman_urdu_question_00,seed_template
+acha thank you yaar aap ne meri bohat help ki bhai,mixed,thanks,mixed_thanks_01,seed_template
+ok please extend the deadline again,english,request,english_request_09,seed_template
+acha zara pani dena aaj,roman_urdu,request,roman_urdu_request_05,seed_template
+ok please update the attendance sheet right now!,english,request,english_request_11,seed_template
+so could you lend me your charger btw.,english,request,english_request_04,seed_template
+"ok hi, hope you are doing well right now",english,greeting,english_greeting_05,seed_template
+acha which bus jati hai university tak bhai,mixed,question,mixed_question_11,seed_template
+meri madad karo bhai!,roman_urdu,request,roman_urdu_request_09,seed_template
+Yaar support team koi reply nahi de rahi tomorrow.,mixed,complaint,mixed_complaint_03,seed_template
+sir please lab manual share kar dein aaj,mixed,request,mixed_request_13,seed_template
+what time does the meeting start tomorrow,english,question,english_question_00,seed_template
+Good evening bhai jaan abhi!,mixed,greeting,mixed_greeting_07,seed_template
+dekho meherbani karke jaaaldi aa jao,roman_urdu,request,roman_urdu_request_08,seed_template
+So i am very disappointed with the support team tomorrow?,english,complaint,english_complaint_04,seed_template
+so can you pick me up from campus btw?,english,request,english_request_10,seed_template
+Btw please mujhe notes send kar do,mixed,request,mixed_request_00,seed_template
+so nobody is replying to my emails tomorrow,english,complaint,english_complaint_08,seed_template
+ok i have been waiting for an hour and no one helped right now!,english,complaint,english_complaint_13,seed_template
+i am very disappointed with the support team btw.,english,complaint,english_complaint_04,seed_template
+Btw hi baji kaisi hain aap abhi?,mixed,greeting,mixed_greeting_13,seed_template
+ok why is the server down tomorrow,english,question,english_question_07,seed_template
+yaar thanks yaar you saved me!,mixed,thanks,mixed_thanks_06,seed_template
+Ok kindly mujhe location bhej dein abhi?,mixed,request,mixed_request_06,seed_template
+yaar hey yaar long time no see kya chal raha hai aaj,mixed,greeting,mixed_greeting_09,seed_template
+dekho tumhari tabiyat ab kaisi hai?,roman_urdu,question,roman_urdu_question_12,seed_template
+ok can you pick me up from campus,english,request,english_request_10,seed_template
+Hey how are you?,english,greeting,english_greeting_04,seed_template
+hi subha bakhaaair have a great day!,mixed,greeting,mixed_greeting_10,seed_template
+ok why is the server down.,english,question,english_question_07,seed_template
+Aap ka bohat bohat shukriya bhai,roman_urdu,thanks,roman_urdu_thanks_01,seed_template
+well good evening.,english,greeting,english_greeting_03,seed_template
+dekho bus kahan se milegi kal!,roman_urdu,question,roman_urdu_question_03,seed_template
+acha hello aap sab ko eid mubarak today,mixed,greeting,mixed_greeting_08,seed_template
+ok kya lab open hai aaj,mixed,question,mixed_question_06,seed_template
+Kaun si kitab parhni hai dobara.,roman_urdu,question,roman_urdu_question_11,seed_template
+delivery bohat late hui and package damaged tha today.,mixed,complaint,mixed_complaint_00,seed_template
+Kya tum kal aa rahe ho aaj!,roman_urdu,question,roman_urdu_question_08,seed_template
+ok good morning btw?,english,greeting,english_greeting_02,seed_template
+acha mujhe location bhej do abhi!,roman_urdu,request,roman_urdu_request_06,seed_template
+acha mujhe apni kitab de do bhai,roman_urdu,request,roman_urdu_request_04,seed_template
+btw thank you baji bohat mehrbani bhai?,mixed,thanks,mixed_thanks_11,seed_template
+acha bohat mehrbani aap ne meri madad ki kal,roman_urdu,thanks,roman_urdu_thanks_05,seed_template
+YAAR SHUKRIYA FOR THE QUICK REPLY.,mixed,thanks,mixed_thanks_02,seed_template
+Acha bohat shukria sir really appreciate it abhi,mixed,thanks,mixed_thanks_04,seed_template
+um i am grateful for your help right now,english,thanks,english_thanks_10,seed_template
+Ok good morning?,english,greeting,english_greeting_02,seed_template
+Arey kaise hooo,roman_urdu,greeting,roman_urdu_greeting_03,seed_template
+ok please mujhe quiz ke baare mein remind kar dena tomorrow!,mixed,request,mixed_request_09,seed_template
+thanks yaar you saved me abhi,mixed,thanks,mixed_thanks_06,seed_template
+arey meherbani aap ki,roman_urdu,thanks,roman_urdu_thanks_02,seed_template
+btw jazakallah thank you so much abhi!,mixed,thanks,mixed_thanks_10,seed_template
+Um nobody is replying to my emails btw?,english,complaint,english_complaint_08,seed_template
+so hello dosto kaise hain aap sab tomorrow!,mixed,greeting,mixed_greeting_11,seed_template
+btw hi subha bakhair have a great day abhi,mixed,greeting,mixed_greeting_10,seed_template
+btw hi everyone salam today!,mixed,greeting,mixed_greeting_06,seed_template
+arey kya tum kal aa rahe ho dobara,roman_urdu,question,roman_urdu_question_08,seed_template
+Ji sab theek thaak,roman_urdu,greeting,roman_urdu_greeting_13,seed_template
+acha mujhe paisay udhaar chahiye,roman_urdu,request,roman_urdu_request_10,seed_template
+well can you pick me up from campus again!,english,request,english_request_10,seed_template
+hi there btw,english,greeting,english_greeting_01,seed_template
+yaar product quality bohat poor hai tomorrow!,mixed,complaint,mixed_complaint_09,seed_template
+Ji mujhe wahan tak chor do bhai,roman_urdu,request,roman_urdu_request_12,seed_template
+koi mere sawal ka jawab nahi deta bhai?,roman_urdu,complaint,roman_urdu_complaint_04,seed_template
+mujhe is service se bohat shikayat hai dobara!,roman_urdu,complaint,roman_urdu_complaint_10,seed_template
+AREY WALAIKUM ASSALAM ABHI.,roman_urdu,greeting,roman_urdu_greeting_02,seed_template
+which bus goes to the university!,english,question,english_question_08,seed_template
+gooood night.,english,greeting,english_greeting_12,seed_template
+mujhe location bhej do abhi,roman_urdu,request,roman_urdu_request_06,seed_template
+The wifi in the hostel is extremely slow right now,english,complaint,english_complaint_09,seed_template
+"Well thank you, it works now?",english,thanks,english_thanks_11,seed_template
+Ji aap kaise hain.,roman_urdu,greeting,roman_urdu_greeting_06,seed_template
+dekho salam,roman_urdu,greeting,roman_urdu_greeting_01,seed_template
+yaar product quality bohat poor hai today?,mixed,complaint,mixed_complaint_09,seed_template
+the product quality is very poor right now.,english,complaint,english_complaint_12,seed_template
+yaar aadab dobara!,roman_urdu,greeting,roman_urdu_greeting_08,seed_template
+Arey meherbani aap ki abhi,roman_urdu,thanks,roman_urdu_thanks_02,seed_template
+Dekho mera saman abhi tak nahi pohancha abhi,roman_urdu,complaint,roman_urdu_complaint_01,seed_template
+yeeeeh cheez bilkul bekar nikli aaj,roman_urdu,complaint,roman_urdu_complaint_11,seed_template
+Arey tahe dil se shukriya aaj,roman_urdu,thanks,roman_urdu_thanks_11,seed_template
+SO THANKS BHAI BOHAT SHUKRIYA ABHI?,mixed,thanks,mixed_thanks_00,seed_template
+acha kya tum kal aa rahe ho abhi.,roman_urdu,question,roman_urdu_question_08,seed_template
+yaar salam?,roman_urdu,greeting,roman_urdu_greeting_01,seed_template
+yaar meherbani aap ki bhai.,roman_urdu,thanks,roman_urdu_thanks_02,seed_template
+acha hello aap sab ko eid mubarak tomorrow.,mixed,greeting,mixed_greeting_08,seed_template
+Arey aap kaise hain abhi,roman_urdu,greeting,roman_urdu_greeting_06,seed_template
+Acha kya haal hai aaj,roman_urdu,greeting,roman_urdu_greeting_04,seed_template
+um do you know the exam date!,english,question,english_question_10,seed_template
+so yaar internet phir se down hai it is so annoying bhai?,mixed,complaint,mixed_complaint_01,seed_template
+mujhe location bhej do kal.,roman_urdu,request,roman_urdu_request_06,seed_template
+arey dukandaar ne mujhe ghalat cheez de di aaj,roman_urdu,complaint,roman_urdu_complaint_07,seed_template
+WELL WHICH BUS GOES TO THE UNIVERSITY!,english,question,english_question_08,seed_template
+ACHA SALAM DOST KYA HAL CHAL HAI.,roman_urdu,greeting,roman_urdu_greeting_07,seed_template
+so can you tell me whoooo the instructor is tomorrow,english,question,english_question_04,seed_template
+thanks yaar you saved me today?,mixed,thanks,mixed_thanks_06,seed_template
+acha ek ghanta wait kiya but koi help nahi tomorrow?,mixed,complaint,mixed_complaint_11,seed_template
+so bhai mujhe ride de do campus tak abhi,mixed,request,mixed_request_11,seed_template
+ji mehrbani aap ka tawun,roman_urdu,thanks,roman_urdu_thanks_13,seed_template
+um good morning again!,english,greeting,english_greeting_02,seed_template
+salam dooost kya hal chal hai dobara!,roman_urdu,greeting,roman_urdu_greeting_07,seed_template
+YAAR DUKANDAAR NE MUJHE GHALAT CHEEZ DE DI ABHI,roman_urdu,complaint,roman_urdu_complaint_07,seed_template
+"hi, hope you are doing well?",english,greeting,english_greeting_05,seed_template
+well kindly share the lab manual!,english,request,english_request_12,seed_template
+yaar shab bakhair?,roman_urdu,greeting,roman_urdu_greeting_10,seed_template
+Yaar unhone mujhe double charge kar diya refund chahiye?,mixed,complaint,mixed_complaint_07,seed_template
+is ki qeemat kya hai abhi!,roman_urdu,question,roman_urdu_question_09,seed_template
+mujhe ek cup chai bana do dobara!,roman_urdu,request,roman_urdu_request_11,seed_template
+so support team koi reply nahi de rahi,mixed,complaint,mixed_complaint_03,seed_template
+ok thanks bhai bohat shukriya bhai.,mixed,thanks,mixed_thanks_00,seed_template
+Sir please lab manual share kar dein abhi,mixed,request,mixed_request_13,seed_template
+arey bohat shukriya bhai,roman_urdu,thanks,roman_urdu_thanks_00,seed_template
+ok the food was cold and the service was terrible btw,english,complaint,english_complaint_00,seed_template
+well thanks a lot for your help right now,english,thanks,english_thanks_01,seed_template
+So good afternoon again.,english,greeting,english_greeting_07,seed_template
+dekho allah aap ko khush rakhe shukriya bhai.,roman_urdu,thanks,roman_urdu_thanks_06,seed_template
+um thank you for your time today.,english,thanks,english_thanks_07,seed_template
+so bhai password reset kaise karte hain abhi.,mixed,question,mixed_question_10,seed_template
+So the wifi in the hostel is extremely slow btw.,english,complaint,english_complaint_09,seed_template
+Well send me the location please today,english,request,english_request_07,seed_template
+so how do i reset my password again?,english,question,english_question_06,seed_template
+mujhe wahan tak chor do!,roman_urdu,request,roman_urdu_request_12,seed_template
+hello everyone tomorrooow?,english,greeting,english_greeting_06,seed_template
+dekho aap kaise hain bhai!,roman_urdu,greeting,roman_urdu_greeting_06,seed_template
+ok assalam o alaikum how are you tomorrow,mixed,greeting,mixed_greeting_03,seed_template
+acha app bar bar crash ho rahi hai?,mixed,complaint,mixed_complaint_04,seed_template
+so hey dost what's up aaj!,mixed,greeting,mixed_greeting_04,seed_template
+um thank you for sharing the notes again,english,thanks,english_thanks_04,seed_template
+dekho kya aaj dukaan khuli hai bhai!,roman_urdu,question,roman_urdu_question_05,seed_template
+Yaar mujhe is service se bohat shikayat hai bhai?,roman_urdu,complaint,roman_urdu_complaint_10,seed_template
+btw mujhe project ka link send karo please tomorrow!,mixed,request,mixed_request_04,seed_template
+well please forward the email to the team?,english,request,english_request_06,seed_template
+hello dosto kaise hain aap sab,mixed,greeting,mixed_greeting_11,seed_template
+So where can i find the lecture slides today!,english,question,english_question_13,seed_template
+dekho aap ne mujhe bohat intezar karwaya kal?,roman_urdu,complaint,roman_urdu_complaint_06,seed_template
+SO HEY HOW ARE YOU RIGHT NOW.,english,greeting,english_greeting_04,seed_template
+so unhone mujhe double charge kar diya refund chahiye bhai,mixed,complaint,mixed_complaint_07,seed_template
+um many thanks for the support today,english,thanks,english_thanks_08,seed_template
+yaar please deadline extend kar dein,mixed,request,mixed_request_05,seed_template
+ji kitni der lagegi,roman_urdu,question,roman_urdu_question_10,seed_template
+ok kindly share the lab manual today!,english,request,english_request_12,seed_template
+when will the results be announced again,english,question,english_question_03,seed_template
+kya project group mein hai ya individual aaj?,mixed,question,mixed_question_12,seed_template
+ji dukandaar ne mujhe ghalat cheez de di bhai!,roman_urdu,complaint,roman_urdu_complaint_07,seed_template
+acha paisay kab milenge,roman_urdu,question,roman_urdu_question_13,seed_template
+um kindly help me with this assignment,english,request,english_request_02,seed_template
+so the lab computers are always broken tomorrow,english,complaint,english_complaint_11,seed_template
+the internet is not working again tomorrow.,english,complaint,english_complaint_02,seed_template
+yaar imtihan kab shuru hoga aaj,roman_urdu,question,roman_urdu_question_02,seed_template
+dekho kal subha mujhe jaga dena dobara?,roman_urdu,request,roman_urdu_request_07,seed_template
+ok what time does the meeting start btw,english,question,english_question_00,seed_template
+can you mujhe call back karna tomorrow!,mixed,request,mixed_request_02,seed_template
+mujhe apni kitab de do,roman_urdu,request,roman_urdu_request_04,seed_template
+Acha class bina bataye cancel kar di gayi aaj!,roman_urdu,complaint,roman_urdu_complaint_09,seed_template
+BOHAT ACHI BAAT SHUKRIYA KAL,roman_urdu,thanks,roman_urdu_thanks_07,seed_template
+well is this assignment individual or group right now,english,question,english_question_12,seed_template
+can you tell me who the instructor is today,english,question,english_question_04,seed_template
+Dekho bus kahan se milegi,roman_urdu,question,roman_urdu_question_03,seed_template
+OK SHUKRIYA SIR THANKS FOR YOUR TIME TODAY,mixed,thanks,mixed_thanks_13,seed_template
+so hey buddy right now,english,greeting,english_greeting_13,seed_template
+ok heeey dost what's up!,mixed,greeting,mixed_greeting_04,seed_template
+Ok bohat shukria sir really appreciate it bhai?,mixed,thanks,mixed_thanks_04,seed_template
+acha assalam o alaikum dobara?,roman_urdu,greeting,roman_urdu_greeting_00,seed_template
+so the product quality is very poor,english,complaint,english_complaint_12,seed_template
+"hi, hope you are doing well today.",english,greeting,english_greeting_05,seed_template
+um much appreciated tomorrow,english,thanks,english_thanks_05,seed_template
+so can you share the project file again,english,request,english_request_01,seed_template
+well how do i reset my passwoord today!,english,question,english_question_06,seed_template
+Ok bhai zara file share karna aaj?,mixed,request,mixed_request_01,seed_template
+good morning sab ko?,mixed,greeting,mixed_greeting_02,seed_template
+mujhe report review karwana hai please check kar do.,mixed,request,mixed_request_08,seed_template
+this is unacceptable i want a refund right now,english,complaint,english_complaint_10,seed_template
+aap ka naam kya hai aaj?,roman_urdu,question,roman_urdu_question_01,seed_template
+acha is class ka timing kya hai.,mixed,question,mixed_question_07,seed_template
+Ok i really appreciate it right now.,english,thanks,english_thanks_02,seed_template
+So i am grateful for your help btw.,english,thanks,english_thanks_10,seed_template
+EK GHANTA WAIT KIYA BUT KOI HELP NAHI AAJ!,mixed,complaint,mixed_complaint_11,seed_template
+Ok thanks for letting me know right now,english,thanks,english_thanks_12,seed_template
+so kindly share the lab manual tomorrow,english,request,english_request_12,seed_template
+Well why is the server down right now,english,question,english_question_07,seed_template
+mujhe report review karwana hai please check kar do aaj.,mixed,request,mixed_request_08,seed_template
+acha yaar please meri help karo assignment mein aaj,mixed,request,mixed_request_03,seed_template
+um hey buddy today,english,greeting,english_greeting_13,seed_template
+dekho assalam o alaikum aaj?,roman_urdu,greeting,roman_urdu_greeting_00,seed_template
+ok thank you bhai jaan abhi.,mixed,thanks,mixed_thanks_05,seed_template
+UM PLEASE EXTEND THE DEADLINE AGAIN,english,request,english_request_09,seed_template
+acha kitni der lagegi dobara,roman_urdu,question,roman_urdu_question_10,seed_template
+assalam o alaikum dobara?,roman_urdu,greeting,roman_urdu_greeting_00,seed_template
+Wifi hostel mein bohat slow hai this is unacceptable?,mixed,complaint,mixed_complaint_08,seed_template
+So thanks for letting me know,english,thanks,english_thanks_12,seed_template
+um hello everyone?,english,greeting,english_greeting_06,seed_template
+yeh work complete kar dena please abhi,mixed,request,mixed_request_10,seed_template
+ACHA YEH WORK COMPLETE KAR DENA PLEASE BHAI?,mixed,request,mixed_request_10,seed_template
+so please mujhe quiz ke baare mein remind kar dena,mixed,request,mixed_request_09,seed_template
+ji khush amdeed dobara!,roman_urdu,greeting,roman_urdu_greeting_11,seed_template
+yaar zara pani dena.,roman_urdu,request,roman_urdu_request_05,seed_template
+jazakallah dobara!,roman_urdu,thanks,roman_urdu_thanks_03,seed_template
+So good afternoon,english,greeting,english_greeting_07,seed_template
+well please update the attendance sheet tomorrow?,english,request,english_request_11,seed_template
+the internet is not working again today,english,complaint,english_complaint_02,seed_template
+please email forward kar dein team ko today,mixed,request,mixed_request_12,seed_template
+btw hello bhai kaise ho abhi?,mixed,greeting,mixed_greeting_00,seed_template
+mera order abhi tak nahi aaya very disappointing tomorrow?,mixed,complaint,mixed_complaint_02,seed_template
+btw unhone mujhe double charge kar diya refund chahiye,mixed,complaint,mixed_complaint_07,seed_template
+ok please remind me about the quiz btw?,english,request,english_request_13,seed_template
+acha bohat achi baat shukriya bhai!,roman_urdu,thanks,roman_urdu_thanks_07,seed_template
+Ok thanks buddy you saved me tomorrow?,english,thanks,english_thanks_09,seed_template
+dekho koi mere sawal ka jawab nahi deta dobara,roman_urdu,complaint,roman_urdu_complaint_04,seed_template
+Acha assalam o alaikum how are you abhi!,mixed,greeting,mixed_greeting_03,seed_template
+Acha koi mere sawal ka jawab nahi deta dobara,roman_urdu,complaint,roman_urdu_complaint_04,seed_template
+Kya lab open hai today?,mixed,question,mixed_question_06,seed_template
+so greetings today,english,greeting,english_greeting_09,seed_template
+which bus goes to the university again.,english,question,english_question_08,seed_template
+"um thanks, that was very helpful btw!",english,thanks,english_thanks_06,seed_template
+the class was cancelled without aaany notice tomorrow,english,complaint,english_complaint_05,seed_template
+ok where is the library yaar mujhe nahi pata abhi,mixed,question,mixed_question_05,seed_template
+acha thanks dost ab kaam ho gaya aaj,mixed,thanks,mixed_thanks_09,seed_template
+I NEED YOU TO REVIEW MY REPORT RIGHT NOW,english,request,english_request_05,seed_template
+um what is the deadline for submission right now,english,question,english_question_09,seed_template
+yaar bohat shukria jaan abhi?,roman_urdu,thanks,roman_urdu_thanks_10,seed_template
+arey internet phir se band ho gaya hai aaj,roman_urdu,complaint,roman_urdu_complaint_02,seed_template
+ok please send me the notes tomorrow,english,request,english_request_00,seed_template
+well thanks for letting me know tomorrow,english,thanks,english_thanks_12,seed_template
+btw kya project group mein hai ya individual aaj!,mixed,question,mixed_question_12,seed_template
+Yaar yaar please meri help karo assignment mein aaj,mixed,request,mixed_request_03,seed_template
+OK IS CLASS KA TIMING KYA HAI TODAY?,mixed,question,mixed_question_07,seed_template
+yaar hello bhaaaai kaise ho!,mixed,greeting,mixed_greeting_00,seed_template
+Ok hey yaar long time no see kya chal raha hai bhai!,mixed,greeting,mixed_greeting_09,seed_template
+Acha apnaaa number mujhe de dein?,roman_urdu,request,roman_urdu_request_13,seed_template
+yaar assalam o alaikum kal?,roman_urdu,greeting,roman_urdu_greeting_00,seed_template
+greetings right nooow,english,greeting,english_greeting_09,seed_template
+ok yaar internet phir se down hai it is so annoying abhi?,mixed,complaint,mixed_complaint_01,seed_template
+please update the attendance sheet tomorrow,english,request,english_request_11,seed_template
+so kya aap ko pata hai results kab aayenge tomorrow.,mixed,question,mixed_question_09,seed_template
+Well i neeeeed you to review my report!,english,request,english_request_05,seed_template
+"um hello, how is your day going right now?",english,greeting,english_greeting_11,seed_template
+dekho mujhe wahan tak chor do dobara.,roman_urdu,request,roman_urdu_request_12,seed_template
+hi there today!,english,greeting,english_greeting_01,seed_template
+well kindly help me with this assignment tomorrow,english,request,english_request_02,seed_template
+so kindly mujhe locaaation bhej dein,mixed,request,mixed_request_06,seed_template
+acha kal subha mujhe jaga dena bhai,roman_urdu,request,roman_urdu_request_07,seed_template
+Assalam o alaikum how are you abhi,mixed,greeting,mixed_greeting_03,seed_template
+so hey yaar long time no see kya chal raha hai.,mixed,greeting,mixed_greeting_09,seed_template
+Kaun si kitab parhni hai bhai.,roman_urdu,question,roman_urdu_question_11,seed_template
+well thanks for letting me know btw.,english,thanks,english_thanks_12,seed_template
+yaar kya lab open hai aaj.,mixed,question,mixed_question_06,seed_template
+Yaar hello bhai kaise ho bhai,mixed,greeting,mixed_greeting_00,seed_template
+Um my order has not arrived yet again?,english,complaint,english_complaint_01,seed_template
+greetings,english,greeting,english_greeting_09,seed_template
+SO BHAI CHARGER DE DO FOR AAAA MINUTE,mixed,request,mixed_request_07,seed_template
+yaar kaun si kitab parhni hai!,roman_urdu,question,roman_urdu_question_11,seed_template
+ok thanks dost ab kaam ho gaya today,mixed,thanks,mixed_thanks_09,seed_template
+Aadab bhai,roman_urdu,greeting,roman_urdu_greeting_08,seed_template
+um the wifi in the hostel is extremely slow tomorrow?,english,complaint,english_complaint_09,seed_template
+Um hey buuddy,english,greeting,english_greeting_13,seed_template
+acha tahe dil se shukriya dobara,roman_urdu,thanks,roman_urdu_thanks_11,seed_template
+btw thanks dost ab kaam ho gaya,mixed,thanks,mixed_thanks_09,seed_template
+Acha sab theek thaak,roman_urdu,greeting,roman_urdu_greeting_13,seed_template
+Acha kya aaj dukaan khuli hai,roman_urdu,question,roman_urdu_question_05,seed_template
+so thanks bhai bohat shukriya,mixed,thanks,mixed_thanks_00,seed_template
+ji aap ka bohat bohat shukriya dobara,roman_urdu,thanks,roman_urdu_thanks_01,seed_template
+Yaar bhai yeh bohat bura experience tha aaj.,mixed,complaint,mixed_complaint_13,seed_template
+acha hello aap sab ko eid mubarak?,mixed,greeting,mixed_greeting_08,seed_template
+so yaar yeh assignment ki deadline kya hai tomorrow,mixed,question,mixed_question_01,seed_template
+can you pick me up from campus!,english,request,english_request_10,seed_template
+btw unhone mujhe double charge kar diya refund chahiye abhi.,mixed,complaint,mixed_complaint_07,seed_template
+OK CLASS CANCEL KAR DI BINA NOTICE KEEE AAJ,mixed,complaint,mixed_complaint_06,seed_template
+ji kal subha mujhe jaga dena bhai?,roman_urdu,request,roman_urdu_request_07,seed_template
+SO THANK YOU YAAR AAP NE MERI BOHAT HELP KI AAJ.,mixed,thanks,mixed_thanks_01,seed_template
+YAAR YEH WORK COMPLETE KAR DENA PLEASE,mixed,request,mixed_request_10,seed_template
+mujhe is service se bohat shikayat hai bhai.,roman_urdu,complaint,roman_urdu_complaint_10,seed_template
+um can you share the project file btw,english,request,english_request_01,seed_template
+ji mehrbani aap ka tawun kal.,roman_urdu,thanks,roman_urdu_thanks_13,seed_template
+can you pick me up from campus btw.,english,request,english_request_10,seed_template
+hi subha bakhair have a great day today.,mixed,greeting,mixed_greeting_10,seed_template
+ok hey dost what's up bhai?,mixed,greeting,mixed_greeting_04,seed_template
+So kindly help me with this assignment btw,english,request,english_request_02,seed_template
+ok exam ka schedule kab announce hoga today.,mixed,question,mixed_question_04,seed_template
+yaar hi yaar kya haal hai,mixed,greeting,mixed_greeting_01,seed_template
+ok yeh server down kyun hai bhai?,mixed,question,mixed_question_13,seed_template
+ok what is the deadline for submission tomorrow.,english,question,english_question_09,seed_template
+Ok the product quality is very poor today,english,complaint,english_complaint_12,seed_template
+bhai mujhe ride de do campus tak abhi,mixed,request,mixed_request_11,seed_template
+so where is the nearest bank today!,english,question,english_question_01,seed_template
+arey imtihan kab shuru hoga aaj,roman_urdu,question,roman_urdu_question_02,seed_template
+dekho khush amdeed dobara.,roman_urdu,greeting,roman_urdu_greeting_11,seed_template
+btw is class ka timing kya hai bhai?,mixed,question,mixed_question_07,seed_template
+Dekho bijli subha se gayab hai dobara,roman_urdu,complaint,roman_urdu_complaint_08,seed_template
+Yaaaaar much appreciated bhai shukriya today.,mixed,thanks,mixed_thanks_08,seed_template
+DEKHO TAHE DIL SE SHUKRIYA DOBARA?,roman_urdu,thanks,roman_urdu_thanks_11,seed_template
+ok what is the deadline for submission,english,question,english_question_09,seed_template
+Ok hey buddy right now,english,greeting,english_greeting_13,seed_template
+So please remind me about the quiz!,english,request,english_request_13,seed_template
+subha bakhair,roman_urdu,greeting,roman_urdu_greeting_05,seed_template
+btw much appreciated bhai shukriya?,mixed,thanks,mixed_thanks_08,seed_template
+Um please remind me about the quiz right now?,english,request,english_request_13,seed_template
+bohat shukria jaan.,roman_urdu,thanks,roman_urdu_thanks_10,seed_template
+please email forward kar dein team ko tomorrow,mixed,request,mixed_request_12,seed_template
+yeh service bilkul bekar hai i want a refund,mixed,complaint,mixed_complaint_10,seed_template
+well hello,english,greeting,english_greeting_00,seed_template
+btw please mujhe notes send kar do bhai.,mixed,request,mixed_request_00,seed_template
+ok good morning tomorrow,english,greeting,english_greeting_02,seed_template
+Tumhari tabiyat ab kaisi hai bhai?,roman_urdu,question,roman_urdu_question_12,seed_template
+Arey aap ka ehsan hai kal,roman_urdu,thanks,roman_urdu_thanks_08,seed_template
+ok the delivery was late and the package was damaged right now?,english,complaint,english_complaint_07,seed_template
+ok i really appreciate it btw.,english,thanks,english_thanks_02,seed_template
+yaar wifi hostel mein bohat slow hai this is unacceptable tomorrow.,mixed,complaint,mixed_complaint_08,seed_template
+kisi ne meri baat nahi suni bhai?,roman_urdu,complaint,roman_urdu_complaint_13,seed_template
+ji koi mere sawal ka jawab nahi deta abhi?,roman_urdu,complaint,roman_urdu_complaint_04,seed_template
+Btw salam hope you are doing well!,mixed,greeting,mixed_greeting_12,seed_template
+jazakallah thank you so much tomorrow?,mixed,thanks,mixed_thanks_10,seed_template
+Um the food was cold and the service was terrible today!,english,complaint,english_complaint_00,seed_template
+aap ne mujhe bohat intezar karwaya bhai,roman_urdu,complaint,roman_urdu_complaint_06,seed_template
+ok thanks buddy you saved me btw,english,thanks,english_thanks_09,seed_template
+Yaar salam dost kya hal chal hai abhi,roman_urdu,greeting,roman_urdu_greeting_07,seed_template
+please send me the notes right now.,english,request,english_request_00,seed_template
+Yaar please mujhe notes send kar do bhai?,mixed,request,mixed_request_00,seed_template
+mehrbani aap ka tawun?,roman_urdu,thanks,roman_urdu_thanks_13,seed_template
+acha khana bilkul thanda tha and service was bad tomorrow,mixed,complaint,mixed_complaint_05,seed_template
+Ji mujhe paisay udhaar chahiye dobara!,roman_urdu,request,roman_urdu_request_10,seed_template
+so kindly mujhe location bhej dein today?,mixed,request,mixed_request_06,seed_template
+Arey yeh kaam kaise hoga bhai,roman_urdu,question,roman_urdu_question_06,seed_template
+hey dost what's up?,mixed,greeting,mixed_greeting_04,seed_template
+Please remind me about the quiz again!,english,request,english_request_13,seed_template
+um i need you to review my report btw!,english,request,english_request_05,seed_template
+btw bhai yeh product kitne ka hai today.,mixed,question,mixed_question_03,seed_template
+btw bohat shukria sir really appreciate it?,mixed,thanks,mixed_thanks_04,seed_template
+bhai charger de do for aaaa minute!,mixed,request,mixed_request_07,seed_template
+OK EK GHANTA WAIT KIYA BUT KOI HELP NAHI AAJ.,mixed,complaint,mixed_complaint_11,seed_template
+Arey bohat mehrbaani aap ne meri madad ki!,roman_urdu,thanks,roman_urdu_thanks_05,seed_template
+Um thank you so much right now?,english,thanks,english_thanks_00,seed_template
+yaar tumhari tabiyat ab kaisi hai kal!,roman_urdu,question,roman_urdu_question_12,seed_template
+thanks for the quick reply today,english,thanks,english_thanks_03,seed_template
+Ok please send me the notes?,english,request,english_request_00,seed_template
+Where is the nearest bank,english,question,english_question_01,seed_template
+yeh service bilkul bekar hai i want a refund bhai,mixed,complaint,mixed_complaint_10,seed_template
+Acha class bina bataye cancel kar di gayi kal!,roman_urdu,complaint,roman_urdu_complaint_09,seed_template
+SO KINDLY SHARE THE LAB MANUAL TODAY?,english,request,english_request_12,seed_template
+Btw salam hope you are doing well tomorrow!,mixed,greeting,mixed_greeting_12,seed_template
+acha thank you baji bohat mehrbani aaj?,mixed,thanks,mixed_thanks_11,seed_template
+um send me the location please right now,english,request,english_request_07,seed_template
+yaar class bina batayee cancel kar di gayi abhi!,roman_urdu,complaint,roman_urdu_complaint_09,seed_template
+i am veeeery disappointed with the support team!,english,complaint,english_complaint_04,seed_template
+ok i really appreciate it again?,english,thanks,english_thanks_02,seed_template
+so please email forward kar dein team ko abhi!,mixed,request,mixed_request_12,seed_template
+ji walaaaaikum assalam aaj!,roman_urdu,greeting,roman_urdu_greeting_02,seed_template
+UM CAAAAN YOU TELL ME WHO THE INSTRUCTOR IS RIGHT NOW,english,question,english_question_04,seed_template
+so please eeextend the deadline today!,english,request,english_request_09,seed_template
+um help me fix this bug today!,english,request,english_request_08,seed_template
+kaun si kitab parhni hai,roman_urdu,question,roman_urdu_question_11,seed_template
+well nobody is replying to my emaiils right now?,english,complaint,english_complaint_08,seed_template
+yaar sab theek thaak kal.,roman_urdu,greeting,roman_urdu_greeting_13,seed_template
+Where is the library yaar mujhe nahi pata?,mixed,question,mixed_question_05,seed_template
+Btw how much time lagega delivery mein today,mixed,question,mixed_question_08,seed_template
+app bar bar crash ho rahi hai,mixed,complaint,mixed_complaint_04,seed_template
+HOW MUCH TIME LAGEGA DELIVERY MEIN.,mixed,question,mixed_question_08,seed_template
+Ok delivery bohat late hui and package damaged tha today,mixed,complaint,mixed_complaint_00,seed_template
+ok what is the deadline foooor submission.,english,question,english_question_09,seed_template
+acha shukriya meeray dost dobara!,roman_urdu,thanks,roman_urdu_thanks_09,seed_template
+dekho subha bakhair bhai,roman_urdu,greeting,roman_urdu_greeting_05,seed_template
+bhai charger de do for a minute abhi.,mixed,request,mixed_request_07,seed_template
+Ok meeting kab start hogi sir,mixed,question,mixed_question_00,seed_template
+ok good morning sab ko abhi,mixed,greeting,mixed_greeting_02,seed_template
+btw thanks for the help aap ka shukriya aaj,mixed,thanks,mixed_thanks_12,seed_template
+well i have been waiting for an hour and no one helped!,english,complaint,english_complaint_13,seed_template
+arey shukriya meray dost kal!,roman_urdu,thanks,roman_urdu_thanks_09,seed_template
+thanks a lot aap ka ehsan bhai.,mixed,thanks,mixed_thanks_03,seed_template
+kya lab open haai!,mixed,question,mixed_question_06,seed_template
+kindly mujhe loooocation bhej dein tomorrow,mixed,request,mixed_request_06,seed_template
+jazakallah thank you so much bhai!,mixed,thanks,mixed_thanks_10,seed_template
+Arey meraaa saman abhi tak nahi pohancha bhai!,roman_urdu,complaint,roman_urdu_complaint_01,seed_template
+btw mujhe project ka link send karo please!,mixed,request,mixed_request_04,seed_template
+ok kya aaaap mujhe bata sakte ho what is the fee!,mixed,question,mixed_question_02,seed_template
+Arey shab bakhair kal.,roman_urdu,greeting,roman_urdu_greeting_10,seed_template
+thank you yaar aap ne meri bohat help ki bhai!,mixed,thanks,mixed_thanks_01,seed_template
+yeh server down kyun hai,mixed,question,mixed_question_13,seed_template
+mujhe eek cup chai bana do abhi?,roman_urdu,request,roman_urdu_request_11,seed_template
+Well the delivery was late and the package was damaged tomorrow,english,complaint,english_complaint_07,seed_template
+yaar please email forward kar dein team ko abhi,mixed,request,mixed_request_12,seed_template
+Yaar kya aaj dukaan khuli hai kal?,roman_urdu,question,roman_urdu_question_05,seed_template
+ji apna number mujhe de dein!,roman_urdu,request,roman_urdu_request_13,seed_template
+UM HOW LONG WILL THE DELIVERY TAKE TODAY!,english,question,english_question_11,seed_template
+Ji aap ka ehsan hai bhai,roman_urdu,thanks,roman_urdu_thanks_08,seed_template
+Um the class was cancelled without any notice!,english,complaint,english_complaint_05,seed_template
+Btw yeh service bilkul bekar hai i want a refund,mixed,complaint,mixed_complaint_10,seed_template
+ji yeh cheez bilkul bekar nikli aaj.,roman_urdu,complaint,roman_urdu_complaint_11,seed_template
+acha shukriya aap ka waqt dene ka abhi?,roman_urdu,thanks,roman_urdu_thanks_12,seed_template
+aap kaise hain aaj,roman_urdu,greeting,roman_urdu_greeting_06,seed_template
+yaar bohat shukriya dobaraaa?,roman_urdu,thanks,roman_urdu_thanks_00,seed_template
+so mujhe project ka link send karo please tomorrow,mixed,request,mixed_request_04,seed_template
+ok the class was cancelled without any notice,english,complaint,english_complaint_05,seed_template
+thanks dost ab kaam ho gaya,mixed,thanks,mixed_thanks_09,seed_template
+Ok bhai charger de do for a minute bhai?,mixed,request,mixed_request_07,seed_template
+yaar aap ka bohat bohat shukriya bhai?,roman_urdu,thanks,roman_urdu_thanks_01,seed_template
+UM MANY THANKS FOR THE SUPPORT RIGHT NOW?,english,thanks,english_thanks_08,seed_template
+shukriya meray dost,roman_urdu,thanks,roman_urdu_thanks_09,seed_template
+ji subha bakhair kaal?,roman_urdu,greeting,roman_urdu_greeting_05,seed_template
+acha khana bilkul thanda tha and service was bad bhai,mixed,complaint,mixed_complaint_05,seed_template
+yaar hi baji kaisi hain aap,mixed,greeting,mixed_greeting_13,seed_template
+dekho aadab abhi,roman_urdu,greeting,roman_urdu_greeting_08,seed_template
+so theee delivery was late and the package was damaged right now,english,complaint,english_complaint_07,seed_template
+acha hello sir aap kaise hain abhi,mixed,greeting,mixed_greeting_05,seed_template
+Ji aap ne mujhe bohat intezar karwaya?,roman_urdu,complaint,roman_urdu_complaint_06,seed_template
+arey aap ka bohat bohat shukriya dobara.,roman_urdu,thanks,roman_urdu_thanks_01,seed_template
+i really appreciate it tomorrow!,english,thanks,english_thanks_02,seed_template
+yaar eid mubarak dobara,roman_urdu,greeting,roman_urdu_greeting_12,seed_template
+dekho kaise ho abhi!,roman_urdu,greeting,roman_urdu_greeting_03,seed_template
+ok you charged me twice for the same item again.,english,complaint,english_complaint_06,seed_template
+So thanks a lot aap ka ehsan aaj,mixed,thanks,mixed_thanks_03,seed_template
+btw please mujhe notes send kar do today!,mixed,request,mixed_request_00,seed_template
+dekho kitni deeer lagegi,roman_urdu,question,roman_urdu_question_10,seed_template
+Um thanks a lot for your help tomorrow.,english,thanks,english_thanks_01,seed_template
+arey zara pani dena bhai,roman_urdu,request,roman_urdu_request_05,seed_template
+ji bohat shukria jaan,roman_urdu,thanks,roman_urdu_thanks_10,seed_template
+Ok thank you baji bohat mehrbani bhai!,mixed,thanks,mixed_thanks_11,seed_template
+btw where is the library yaar mujhe nahi pata aaj?,mixed,question,mixed_question_05,seed_template
+So thanks yaar you saved me today?,mixed,thanks,mixed_thanks_06,seed_template
+ok app bar bar crash ho rahi hai abhi!,mixed,complaint,mixed_complaint_04,seed_template
+acha khana bohat thanda tha aur service bohat kharab thi aaj?,roman_urdu,complaint,roman_urdu_complaint_00,seed_template
+So support team koi reply nahi de rahi today,mixed,complaint,mixed_complaint_03,seed_template
+ok mujhe report review karwana hai please check kar do bhai!,mixed,request,mixed_request_08,seed_template
+arey shukriya meray dost abhi.,roman_urdu,thanks,roman_urdu_thanks_09,seed_template
+Acha app bar bar crash ho rahi hai tomorrow.,mixed,complaint,mixed_complaint_04,seed_template
+Meherbani karke mujhe call karna kal!,roman_urdu,request,roman_urdu_request_01,seed_template
+AREY AAP KA EHSAN HAI ABHI,roman_urdu,thanks,roman_urdu_thanks_08,seed_template
+arey maine paisay dooo dafa diye hain,roman_urdu,complaint,roman_urdu_complaint_05,seed_template
+bhai yeh product kitne ka hai bhai,mixed,question,mixed_question_03,seed_template
+how do i reset my password!,english,question,english_question_06,seed_template
+Well this is unacceptable i want a refund btw?,english,complaint,english_complaint_10,seed_template
+arey tahe dil se shukriya bhai,roman_urdu,thanks,roman_urdu_thanks_11,seed_template
+ACHA UNHONE MUJHE DOUBLE CHARGE KAR DIYA REFUND CHAHIYE AAAJ?,mixed,complaint,mixed_complaint_07,seed_template
+Um please call me when you are free tomorrow,english,request,english_request_03,seed_template
+Dekho mujhe location bhej do!,roman_urdu,request,roman_urdu_request_06,seed_template
+Hi there!,english,greeting,english_greeting_01,seed_template
+acha meherbani karke mujhe call karna dobara!,roman_urdu,request,roman_urdu_request_01,seed_template
+Well can you pick me up from campus!,english,request,english_request_10,seed_template
+Yaaaaar bohat shukriya abhi?,roman_urdu,thanks,roman_urdu_thanks_00,seed_template
+btw yeh service bilkul bekar hai i want a refund abhi.,mixed,complaint,mixed_complaint_10,seed_template
+So wifi hostel mein bohat slow hai this is unacceptable tomorrow?,mixed,complaint,mixed_complaint_08,seed_template
+support team koi reply nahi de rahi?,mixed,complaint,mixed_complaint_03,seed_template
+btw much appreciated bhai shukriya abhi,mixed,thanks,mixed_thanks_08,seed_template
+yaar good evening bhai jaan,mixed,greeting,mixed_greeting_07,seed_template
+Do yoou know the exam date btw?,english,question,english_question_10,seed_template
+dekho kisi ne meri baat nahi suni bhai?,roman_urdu,complaint,roman_urdu_complaint_13,seed_template
+um this is unacceptable i want a refund btw,english,complaint,english_complaint_10,seed_template
+acha hi baji kaisi hain aap abhi?,mixed,greeting,mixed_greeting_13,seed_template
+yaar can you mujhe call back karna abhi.,mixed,request,mixed_request_02,seed_template
+yaar kisi ne meri baat nahi suni aaj.,roman_urdu,complaint,roman_urdu_complaint_13,seed_template
+acha bohat mehrbani aap ne meri madad ki aaj?,roman_urdu,thanks,roman_urdu_thanks_05,seed_template
+arey is ki qeemat kya hai aaj!,roman_urdu,question,roman_urdu_question_09,seed_template
+arey kal subha mujhe jaga dena,roman_urdu,request,roman_urdu_request_07,seed_template
+Yaar mujhe project ka link send karo please.,mixed,request,mixed_request_04,seed_template
+wifi hostel mein bohat slow hai this is unacceptable aaj.,mixed,complaint,mixed_complaint_08,seed_template
+please extend the deadline btw?,english,request,english_request_09,seed_template
+Arey sab theek thaak dobara,roman_urdu,greeting,roman_urdu_greeting_13,seed_template
+bhai password reeeeset kaise karte hain bhai!,mixed,question,mixed_question_10,seed_template
+Yaar mujhe report review karwana hai please check kar do abhi,mixed,request,mixed_request_08,seed_template
+yaar subha bakhair bhai?,roman_urdu,greeting,roman_urdu_greeting_05,seed_template
+hello dosto kaise hain aap sab abhi,mixed,greeting,mixed_greeting_11,seed_template
+Yaar product quality bohat poor hai abhi,mixed,complaint,mixed_complaint_09,seed_template
+My order has not arrived yet tomorrow,english,complaint,english_complaint_01,seed_template
+hey buddy btw!,english,greeting,english_greeting_13,seed_template
+yaar assalam o alaikum how are you,mixed,greeting,mixed_greeting_03,seed_template
+shukriya meray dost bhai,roman_urdu,thanks,roman_urdu_thanks_09,seed_template
+so khana bilkul thanda tha and service was bad,mixed,complaint,mixed_complaint_05,seed_template
+Yeh cheez biiilkul bekar nikli bhai,roman_urdu,complaint,roman_urdu_complaint_11,seed_template
+hello bhai kaise ho abhi,mixed,greeting,mixed_greeting_00,seed_template
+Mujhe ek cup chai bana do.,roman_urdu,request,roman_urdu_request_11,seed_template
+hello aap sab ko eid mubarak aaj,mixed,greeting,mixed_greeting_08,seed_template
+acha thank you bhaaai jaan aaj!,mixed,thanks,mixed_thanks_05,seed_template
+DEKHO AAP KA BOHAT BOHAT SHUKRIYA?,roman_urdu,thanks,roman_urdu_thanks_01,seed_template
+ok how much does this cost.,english,question,english_question_02,seed_template
+yaar kya lab open hai today,mixed,question,mixed_question_06,seed_template
+Ok good evening bhai jaan!,mixed,greeting,mixed_greeting_07,seed_template
+kharab raste ne pareshan kar diya hai,roman_urdu,complaint,roman_urdu_complaint_12,seed_template
+JI KYA HAAL HAI,roman_urdu,greeting,roman_urdu_greeting_04,seed_template
+arey mujhe apni kitab de do abhi.,roman_urdu,request,roman_urdu_request_04,seed_template
+um hi there,english,greeting,english_greeting_01,seed_template
+"so hi, nice to meet you?",english,greeting,english_greeting_10,seed_template
+so bhai password reset kaise karte hain bhai?,mixed,question,mixed_question_10,seed_template
+So yaar yeh assignment ki deadline kya hai abhi,mixed,question,mixed_question_01,seed_template
+ok please forward the email to the team again,english,request,english_request_06,seed_template
+So what time does the meeting start.,english,question,english_question_00,seed_template
+"Hey, what's up?",english,greeting,english_greeting_08,seed_template
+acha lab ke computers hamesha kharab rehte hain bhai.,mixed,complaint,mixed_complaint_12,seed_template
+Ok the wifi in the hostel is extremely slow btw.,english,complaint,english_complaint_09,seed_template
+yaar ghaar kab pohanchoge abhi,roman_urdu,question,roman_urdu_question_07,seed_template
+how much time lagega delivery mein abhi,mixed,question,mixed_question_08,seed_template
+arey kaise ho!,roman_urdu,greeting,roman_urdu_greeting_03,seed_template
+thanks a lot for your help today!,english,thanks,english_thanks_01,seed_template
+arey khush amdeed kal,roman_urdu,greeting,roman_urdu_greeting_11,seed_template
+bohat shukriya aaj,roman_urdu,thanks,roman_urdu_thanks_00,seed_template
+Yaar aadab kaaaal.,roman_urdu,greeting,roman_urdu_greeting_08,seed_template
+MUJHE IS SERVICE SE BOHAT SHIKAYAT HAI ABHI,roman_urdu,complaint,roman_urdu_complaint_10,seed_template
+acha mujhe ek cup chai bana do aaj?,roman_urdu,request,roman_urdu_request_11,seed_template
+um do you know the exam date btw,english,question,english_question_10,seed_template
+ok good night today!,english,greeting,english_greeting_12,seed_template
+Arey aap ka naaam kya hai?,roman_urdu,question,roman_urdu_question_01,seed_template
+dekho bohat shukria jaan?,roman_urdu,thanks,roman_urdu_thanks_10,seed_template
+so why is the server down!,english,question,english_question_07,seed_template
+So thank you baji bohat mehrbani bhai.,mixed,thanks,mixed_thanks_11,seed_template
+Ji meherbani karke mujhe call karna bhai,roman_urdu,request,roman_urdu_request_01,seed_template
+Yaar which bus jati hai university tak,mixed,question,mixed_question_11,seed_template
+thanks bhai bohat shukriya abhi!,mixed,thanks,mixed_thanks_00,seed_template
+greetings tooooday?,english,greeting,english_greeting_09,seed_template
+exam ka schedule kab announce hoga!,mixed,question,mixed_question_04,seed_template
+Hi there right now.,english,greeting,english_greeting_01,seed_template
+um please send me the notes.,english,request,english_request_00,seed_template
+"Well hello, how is your day going btw!",english,greeting,english_greeting_11,seed_template
+Acha mujhe apne notes bhej do bhai?,roman_urdu,request,roman_urdu_request_00,seed_template
+yaar khush amdeed dobara,roman_urdu,greeting,roman_urdu_greeting_11,seed_template
+um please remind me about the quiz,english,request,english_request_13,seed_template
+Yaar hi everyone salam tomorrow?,mixed,greeting,mixed_greeting_06,seed_template
+The food was cold and the service was terrible tomorrow,english,complaint,english_complaint_00,seed_template
+acha support team koi reply nahi de rahi aaj?,mixed,complaint,mixed_complaint_03,seed_template
+ok bhai yeh product kitne ka hai aaj.,mixed,question,mixed_question_03,seed_template
+um hey how are you,english,greeting,english_greeting_04,seed_template
+btw yeh work complete kar dena please tomorrow.,mixed,request,mixed_request_10,seed_template
+"ok thank you, it wooorks now.",english,thanks,english_thanks_11,seed_template
+btw hello bhai kaise ho tomorrow?,mixed,greeting,mixed_greeting_00,seed_template
+hey yaar long time no see kya chal raha hai bhai,mixed,greeting,mixed_greeting_09,seed_template
+yaar salam hope you are doing well tomorrow,mixed,greeting,mixed_greeting_12,seed_template
+ok i am grateful for your help right now?,english,thanks,english_thanks_10,seed_template
+yaar hello dosto kaise hain aap sab,mixed,greeting,mixed_greeting_11,seed_template
+ok the delivery was late and the package was damaged btw?,english,complaint,english_complaint_07,seed_template
+good morning sab ko abhi,mixed,greeting,mixed_greeting_02,seed_template
+ji kitni der lagegi bhaiiii.,roman_urdu,question,roman_urdu_question_10,seed_template
+arey paisay kab milenge abhi,roman_urdu,question,roman_urdu_question_13,seed_template
+well the product quality is very poor,english,complaint,english_complaint_12,seed_template
+Acha how much time lagega delivery mein?,mixed,question,mixed_question_08,seed_template
+btw can you mujhe call back karna?,mixed,request,mixed_request_02,seed_template
+ok the class was cancelled without any notice right now?,english,complaint,english_complaint_05,seed_template
+thanks dost ab kaam ho gaya abhi!,mixed,thanks,mixed_thanks_09,seed_template
+Well please update the attendance sheet today?,english,request,english_request_11,seed_template
+please extend the deadline.,english,request,english_request_09,seed_template
+AREY MEHERBANI KARKE JALDI AA JAO DOBARA.,roman_urdu,request,roman_urdu_request_08,seed_template
+hello bhai kaise ho tomorrow?,mixed,greeting,mixed_greeting_00,seed_template
+kya haal hai abhi!,roman_urdu,greeting,roman_urdu_greeting_04,seed_template
+hello aap sab ko eid mubarak today.,mixed,greeting,mixed_greeting_08,seed_template
+arey is ki qeemat kya hai kal,roman_urdu,question,roman_urdu_question_09,seed_template
+ok kya project group mein hai ya individual abhi,mixed,question,mixed_question_12,seed_template
+yaar kya lab open hai!,mixed,question,mixed_question_06,seed_template
+SO WHICH BUS GOES TO THE UNIVERSITY TOMORROW?,english,question,english_question_08,seed_template
+arey kisi ne meri baat nahi suni?,roman_urdu,complaint,roman_urdu_complaint_13,seed_template
+Shaab bakhair bhai,roman_urdu,greeting,roman_urdu_greeting_10,seed_template
+"Hello, how is your day going again?",english,greeting,english_greeting_11,seed_template
+So thanks for the help aap ka shukriya abhi?,mixed,thanks,mixed_thanks_12,seed_template
+yaar shukriya for the quick reply bhai?,mixed,thanks,mixed_thanks_02,seed_template
+Acha dukandaar ne mujhe ghalat cheez de di?,roman_urdu,complaint,roman_urdu_complaint_07,seed_template
+So ek ghanta wait kiya but koi help nahi tomorrow,mixed,complaint,mixed_complaint_11,seed_template
+well how much does this cost btw.,english,question,english_question_02,seed_template
+ok can you share the project file btw,english,request,english_request_01,seed_template
+ok hello everyone tomorrow,english,greeting,english_greeting_06,seed_template
+Sooo delivery bohat late hui and package damaged tha today,mixed,complaint,mixed_complaint_00,seed_template
+so is class ka timing kya hai aaj,mixed,question,mixed_question_07,seed_template
+arey mujheeee thora sa waqt dein aaj.,roman_urdu,request,roman_urdu_request_02,seed_template
+JI KYA AAJ DUKAAN KHULI HAI KAL,roman_urdu,question,roman_urdu_question_05,seed_template
+dekho yeh kitne ka hai aaj,roman_urdu,question,roman_urdu_question_00,seed_template
+thanks bhai bohat shukriya aaaabhi,mixed,thanks,mixed_thanks_00,seed_template
+ji khairiyat se ho dobara,roman_urdu,greeting,roman_urdu_greeting_09,seed_template
+Why is the server down.,english,question,english_question_07,seed_template
+Ok thank you for your time.,english,thanks,english_thanks_07,seed_template
+please mujhe notes send kar do aaj.,mixed,request,mixed_request_00,seed_template
+yaar dukandaar ne mujhe ghalat cheez de di,roman_urdu,complaint,roman_urdu_complaint_07,seed_template
+"ok thank you, it works now again.",english,thanks,english_thanks_11,seed_template
+exam ka schedule kab announce hoga aaj,mixed,question,mixed_question_04,seed_template
+the lab computers are always broken today.,english,complaint,english_complaint_11,seed_template
+good night.,english,greeting,english_greeting_12,seed_template
+So many thanks for the support?,english,thanks,english_thanks_08,seed_template
+ji kharab raste ne pareshan kar diya hai bhai!,roman_urdu,complaint,roman_urdu_complaint_12,seed_template
+yaar khush amdeed kal?,roman_urdu,greeting,roman_urdu_greeting_11,seed_template
+Ok i am very disappointed with the support team tomorrow!,english,complaint,english_complaint_04,seed_template
+well could you lend me your chargeer today?,english,request,english_request_04,seed_template
+Yeh work complete kar dena please tomorrow,mixed,request,mixed_request_10,seed_template
+"ok hey, what's up right now",english,greeting,english_greeting_08,seed_template
+arey tahe dil se shukriya aaabhi.,roman_urdu,thanks,roman_urdu_thanks_11,seed_template
+btw bhai yeh product kitne ka hai.,mixed,question,mixed_question_03,seed_template
+Kitni der lagegi bhai,roman_urdu,question,roman_urdu_question_10,seed_template
+bohat shukriaaa sir really appreciate it aaj,mixed,thanks,mixed_thanks_04,seed_template
+Baraye meherbani darwaza band kar dein,roman_urdu,request,roman_urdu_request_03,seed_template
+Acha kya project group mein hai ya individual,mixed,question,mixed_question_12,seed_template
+so this is unacceptable i want a refund right now.,english,complaint,english_complaint_10,seed_template
+Yaar mujhe is service se bohat shikayat hai!,roman_urdu,complaint,roman_urdu_complaint_10,seed_template
+Mujhe project ka link send karo please tomorrow!,mixed,request,mixed_request_04,seed_template
+arey kharab raste ne pareshan kaaaar diya hai dobara,roman_urdu,complaint,roman_urdu_complaint_12,seed_template
+shukriya sir thanks for your time bhai!,mixed,thanks,mixed_thanks_13,seed_template
+ji shukriya meray dost dobara?,roman_urdu,thanks,roman_urdu_thanks_09,seed_template
+ok support team koi reply nahi de rahi bhai!,mixed,complaint,mixed_complaint_03,seed_template
+Ok help me fix this bug btw,english,request,english_request_08,seed_template
+yaar wifi hostel mein bohat slow hai this is unacceptable.,mixed,complaint,mixed_complaint_08,seed_template
+acha shukriya aap kaaa waqt dene ka abhi!,roman_urdu,thanks,roman_urdu_thanks_12,seed_template
+arey mujhe location bhej do.,roman_urdu,request,roman_urdu_request_06,seed_template
+kitni der lagegi,roman_urdu,question,roman_urdu_question_10,seed_template
+acha bhai mujhe ride de do campus tak bhai,mixed,request,mixed_request_11,seed_template
+acha hi yaar kya haal hai tomorrow?,mixed,greeting,mixed_greeting_01,seed_template
+I have been waiting for an hour and no one helped btw.,english,complaint,english_complaint_13,seed_template
+Well hi there right now.,english,greeting,english_greeting_01,seed_template
+acha kaun si kitab parhni hai bhai!,roman_urdu,question,roman_urdu_question_11,seed_template
+Um i have been waiting for an hour and no one helped again,english,complaint,english_complaint_13,seed_template
+yaar wifi hostel mein bohat slow hai this is unacceptable today,mixed,complaint,mixed_complaint_08,seed_template
+acha shab bakhair aaj!,roman_urdu,greeting,roman_urdu_greeting_10,seed_template
+btw bhai password reset kaise karte hain today?,mixed,question,mixed_question_10,seed_template
+"thanks, that was very helpful tomorrow.",english,thanks,english_thanks_06,seed_template
+btw hello dosto kaise hain aap sab abhi.,mixed,greeting,mixed_greeting_11,seed_template
+is this assignment individual or group tomorrow!,english,question,english_question_12,seed_template
+ok bhai charger de do for a minute.,mixed,request,mixed_request_07,seed_template
+ok what time does the meeting start today!,english,question,english_question_00,seed_template
+Well thank you for your time today,english,thanks,english_thanks_07,seed_template
+Yeh kitne ka hai!,roman_urdu,question,roman_urdu_question_00,seed_template
+so how do i reset my password tomorrow?,english,question,english_question_06,seed_template
+So aap ka bohat thanks for sharing notes today,mixed,thanks,mixed_thanks_07,seed_template
+yaar can you mujhe call back karna tomorrow,mixed,request,mixed_request_02,seed_template

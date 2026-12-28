@@ -1,0 +1,8 @@
+scikit-learn>=1.3   # use the SAME version the notebook printed (see models/sklearn_version.txt)
+pandas
+numpy
+matplotlib
+seaborn
+joblib
+flask
+requests

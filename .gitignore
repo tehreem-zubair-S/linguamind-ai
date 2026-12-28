@@ -1,0 +1,20 @@
+# secrets - never commit these
+.env
+*.env
+secrets*
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# generated archive (the models/ folder itself is kept so the app runs after cloning)
+models.zip
