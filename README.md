@@ -46,6 +46,6 @@ Notes: WhatsApp only moves text in and out. The prediction is made by your train
 (free-form replies are allowed inside the customer-service window that opens when the user messages you; the API version in `GRAPH_VERSION` should be checked against Meta's docs).
 If you cannot get API access in time, demonstrate the web interface and show the webhook tests in `test_app.py`.
 
-## 4. Improve the dataset (do this before submission)
+## 4. Improve the dataset 
 Append real messages to the CSV: `text,language,intent,base_id,source` with `source=group_collected` and
 `base_id` left empty. Remove names and phone numbers. Aim for 50+ messages per language per member. Re-run the notebook.
