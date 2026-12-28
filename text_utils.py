@@ -57,6 +57,13 @@ def predict_with_confidence(pipeline, text: str):
     return clf.classes_[k], float(probs[k])
 
 
+# Below these confidences the bot says "not sure". The thresholds differ per task because the two
+# deployed models score on different scales (LR probabilities vs SVM softmax scores). They were chosen
+# from unseen-message cross-validation (notebook section 8b): intent < 0.40 was right ~81% of the time
+# vs ~99% above it; language < 0.60 was right ~56% vs ~92%. RE-TUNE after retraining on new data.
+THRESHOLDS = {"language": 0.60, "intent": 0.40}
+
+
 def predict_message(language_model, intent_model, text: str) -> dict:
     """Run both trained models on one message."""
     text = (text or "").strip()
@@ -68,6 +75,8 @@ def predict_message(language_model, intent_model, text: str) -> dict:
         "text": text, "ok": True,
         "language": lang, "language_confidence": round(lang_conf, 3),
         "intent": intent, "intent_confidence": round(intent_conf, 3),
+        "language_uncertain": lang_conf < THRESHOLDS["language"],
+        "intent_uncertain": intent_conf < THRESHOLDS["intent"],
     }
 
 
@@ -75,12 +84,18 @@ LANG_LABEL = {"english": "English", "roman_urdu": "Roman Urdu", "mixed": "Mixed 
 
 
 def format_reply(result: dict) -> str:
-    """Human-readable text used for the WhatsApp reply and the web page."""
+    """Human-readable text used for the WhatsApp reply. Hedges when the model is unsure."""
     if not result.get("ok"):
         return "Sorry, I couldn't read any text in that message. Please send a short English / Roman Urdu message."
-    return (
-        "LinguaMind AI result\n"
-        f"Language: {LANG_LABEL.get(result['language'], result['language'])} "
-        f"({result['language_confidence']:.0%})\n"
-        f"Intent: {result['intent'].capitalize()} ({result['intent_confidence']:.0%})"
-    )
+    lang_name = LANG_LABEL.get(result["language"], result["language"])
+    lang_line = (f"Language: Probably {lang_name} ({result['language_confidence']:.0%}, not sure)"
+                 if result["language_uncertain"] else
+                 f"Language: {lang_name} ({result['language_confidence']:.0%})")
+    intent_name = result["intent"].capitalize()
+    intent_line = (f"Intent: Possibly {intent_name} ({result['intent_confidence']:.0%}, not sure)"
+                   if result["intent_uncertain"] else
+                   f"Intent: {intent_name} ({result['intent_confidence']:.0%})")
+    lines = ["LinguaMind AI result", lang_line, intent_line]
+    if result["language_uncertain"] or result["intent_uncertain"]:
+        lines.append("I'm not fully sure about this one. A clearer or longer message helps.")
+    return "\n".join(lines)

@@ -45,4 +45,14 @@ with mock.patch.object(A.requests, "post") as rp:
     assert "only analyse text" in rp.call_args.kwargs["json"]["text"]["body"]
     status_only = {"entry": [{"changes": [{"value": {"statuses": [{"id": "x", "status": "read"}]}}]}]}
     assert post(status_only).status_code == 200 and rp.call_count == 2
+# 5 low-confidence hedging
+r = c.post("/api/predict", json={"text": "ok"}).json
+assert r["intent_uncertain"] is True, r
+assert c.post("/api/predict", json={"text": "thank you so much for the notes"}).json["intent_uncertain"] is False
+with mock.patch.object(A.requests, "post") as rp:
+    rp.return_value.status_code = 200
+    post(wa_payload("m9", "ok"))
+    assert "not fully sure" in rp.call_args.kwargs["json"]["text"]["body"]
+    post(wa_payload("m10", "thank you so much for the notes"))
+    assert "not fully sure" not in rp.call_args.kwargs["json"]["text"]["body"]
 print("All app tests passed")

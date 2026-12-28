@@ -81,8 +81,8 @@ PAGE = """
 {% if result %}
 <div class="card">
  {% if result.ok %}
-  <div class="row"><b>Language</b><span>{{ result.language_label }} ({{ '%.0f' % (result.language_confidence*100) }}%)</span></div>
-  <div class="row"><b>Intent</b><span>{{ result.intent|capitalize }} ({{ '%.0f' % (result.intent_confidence*100) }}%)</span></div>
+  <div class="row"><b>Language</b><span>{% if result.language_uncertain %}Probably {% endif %}{{ result.language_label }} ({{ '%.0f' % (result.language_confidence*100) }}%{% if result.language_uncertain %}, not sure{% endif %})</span></div>
+  <div class="row"><b>Intent</b><span>{% if result.intent_uncertain %}Possibly {% endif %}{{ result.intent|capitalize }} ({{ '%.0f' % (result.intent_confidence*100) }}%{% if result.intent_uncertain %}, not sure{% endif %})</span></div>
  {% else %}<span class="err">{{ result.error }}</span>{% endif %}
 </div>
 {% endif %}
